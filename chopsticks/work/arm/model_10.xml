@@ -1,0 +1,566 @@
+<mujoco model="panda nohand">
+  <compiler angle="radian" />
+  <default>
+    <default class="panda">
+      <material shininess="0.25" />
+      <joint range="-2.8973 2.8973" armature="0.1" damping="1" />
+      <site size="0.001 0.005 0.005" group="4" rgba="0.5 0.5 0.5 0.3" />
+      <general ctrlrange="-2.8973 2.8973" forcerange="-87 87" biastype="affine" />
+      <default class="finger">
+        <joint type="slide" range="0 0.04" axis="0 1 0" />
+      </default>
+      <default class="panda/visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2" />
+      </default>
+      <default class="panda/collision">
+        <geom type="mesh" group="3" />
+      </default>
+    </default>
+    <geom friction="0.5" solref="0.004" solimp="0.95 0.99" />
+    <default class="right_hand">
+      <mesh scale="0.001 0.001 0.001" />
+      <joint armature="0.0002" damping="0.05" frictionloss="0.01" axis="1 0 0" />
+      <general forcerange="-1 1" input="pos" biastype="affine" biasprm="0 -1" />
+      <default class="wrist">
+        <joint damping="0.5" />
+        <default class="wrist_y">
+          <joint range="-0.523599 0.174533" axis="0 1 0" />
+          <general ctrlrange="-0.523599 0.174533" forcerange="-10 10" gainprm="10" biasprm="0 -10" />
+        </default>
+        <default class="wrist_x">
+          <joint range="-0.698132 0.488692" />
+          <general ctrlrange="-0.698132 0.488692" forcerange="-5 5" gainprm="8" biasprm="0 -8" />
+        </default>
+      </default>
+      <default class="thumb">
+        <default class="thbase">
+          <joint range="-1.0472 1.0472" axis="0 0 -1" />
+          <general ctrlrange="-1.0472 1.0472" forcerange="-3 3" gainprm="0.4" biasprm="0 -0.4" />
+        </default>
+        <default class="thproximal">
+          <joint range="0 1.22173" />
+          <general ctrlrange="0 1.22173" forcerange="-2 2" />
+        </default>
+        <default class="thhub">
+          <joint range="-0.20944 0.20944" />
+          <general ctrlrange="-0.20944 0.20944" gainprm="0.5" biasprm="0 -0.5" />
+        </default>
+        <default class="thmiddle">
+          <joint range="-0.698132 0.698132" axis="0 -1 0" />
+          <general ctrlrange="-0.698132 0.698132" gainprm="1.5" biasprm="0 -1.5" />
+        </default>
+        <default class="thdistal">
+          <joint range="-0.261799 1.5708" />
+          <general ctrlrange="-0.261799 1.5708" />
+        </default>
+      </default>
+      <default class="metacarpal">
+        <joint range="0 0.785398" axis="0.573576 0 0.819152" />
+        <general ctrlrange="0 0.785398" />
+      </default>
+      <default class="knuckle">
+        <joint range="-0.349066 0.349066" axis="0 -1 0" />
+        <general ctrlrange="-0.349066 0.349066" />
+      </default>
+      <default class="proximal">
+        <joint range="-0.261799 1.5708" />
+        <general ctrlrange="-0.261799 1.5708" />
+      </default>
+      <default class="middle_distal">
+        <joint range="0 1.5708" />
+        <general ctrlrange="0 3.1415" gainprm="0.5" biasprm="0 -0.5" />
+      </default>
+      <default class="plastic">
+        <default class="plastic_visual">
+          <geom type="mesh" contype="0" conaffinity="0" group="2" material="black" />
+        </default>
+        <default class="plastic_collision">
+          <geom group="3" />
+        </default>
+      </default>
+    </default>
+  </default>
+  <asset>
+    <material name="white" class="panda" />
+    <material name="off_white" class="panda" rgba="0.901961 0.921569 0.929412 1" />
+    <material name="dark_grey" class="panda" rgba="0.25 0.25 0.25 1" />
+    <material name="green" class="panda" rgba="0 1 0 1" />
+    <material name="light_blue" class="panda" rgba="0.039216 0.541176 0.780392 1" />
+    <mesh name="link0_c" content_type="model/stl" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link0.stl" />
+    <mesh name="link1_c" content_type="model/stl" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link1.stl" />
+    <mesh name="link2_c" content_type="model/stl" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link2.stl" />
+    <mesh name="link3_c" content_type="model/stl" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link3.stl" />
+    <mesh name="link4_c" content_type="model/stl" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link4.stl" />
+    <mesh name="link5_c0" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link5_collision_0.obj" />
+    <mesh name="link5_c1" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link5_collision_1.obj" />
+    <mesh name="link5_c2" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link5_collision_2.obj" />
+    <mesh name="link6_c" content_type="model/stl" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6.stl" />
+    <mesh name="link7_c" content_type="model/stl" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link7.stl" />
+    <mesh name="link0_0" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link0_0.obj" />
+    <mesh name="link0_1" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link0_1.obj" />
+    <mesh name="link0_2" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link0_2.obj" />
+    <mesh name="link0_3" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link0_3.obj" />
+    <mesh name="link0_4" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link0_4.obj" />
+    <mesh name="link0_5" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link0_5.obj" />
+    <mesh name="link0_7" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link0_7.obj" />
+    <mesh name="link0_8" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link0_8.obj" />
+    <mesh name="link0_9" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link0_9.obj" />
+    <mesh name="link0_10" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link0_10.obj" />
+    <mesh name="link0_11" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link0_11.obj" />
+    <mesh name="link1" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link1.obj" />
+    <mesh name="link2" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link2.obj" />
+    <mesh name="link3_0" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link3_0.obj" />
+    <mesh name="link3_1" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link3_1.obj" />
+    <mesh name="link3_2" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link3_2.obj" />
+    <mesh name="link3_3" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link3_3.obj" />
+    <mesh name="link4_0" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link4_0.obj" />
+    <mesh name="link4_1" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link4_1.obj" />
+    <mesh name="link4_2" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link4_2.obj" />
+    <mesh name="link4_3" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link4_3.obj" />
+    <mesh name="link5_0" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link5_0.obj" />
+    <mesh name="link5_1" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link5_1.obj" />
+    <mesh name="link5_2" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link5_2.obj" />
+    <mesh name="link6_0" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_0.obj" />
+    <mesh name="link6_1" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_1.obj" />
+    <mesh name="link6_2" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_2.obj" />
+    <mesh name="link6_3" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_3.obj" />
+    <mesh name="link6_4" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_4.obj" />
+    <mesh name="link6_5" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_5.obj" />
+    <mesh name="link6_6" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_6.obj" />
+    <mesh name="link6_7" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_7.obj" />
+    <mesh name="link6_8" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_8.obj" />
+    <mesh name="link6_9" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_9.obj" />
+    <mesh name="link6_10" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_10.obj" />
+    <mesh name="link6_11" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_11.obj" />
+    <mesh name="link6_12" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_12.obj" />
+    <mesh name="link6_13" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_13.obj" />
+    <mesh name="link6_14" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_14.obj" />
+    <mesh name="link6_15" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_15.obj" />
+    <mesh name="link6_16" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link6_16.obj" />
+    <mesh name="link7_0" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link7_0.obj" />
+    <mesh name="link7_1" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link7_1.obj" />
+    <mesh name="link7_2" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link7_2.obj" />
+    <mesh name="link7_3" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link7_3.obj" />
+    <mesh name="link7_4" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link7_4.obj" />
+    <mesh name="link7_5" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link7_5.obj" />
+    <mesh name="link7_6" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link7_6.obj" />
+    <mesh name="link7_7" content_type="model/obj" file="shared/third_party/mujoco_menagerie/franka_emika_panda/assets/link7_7.obj" />
+    <texture type="skybox" colorspace="auto" builtin="gradient" rgb1="0.94 0.94 0.94" rgb2="0.94 0.94 0.94" width="256" height="1536" />
+    <material name="black" shininess="0.25" rgba="0.25 0.25 0.25 1" />
+    <material name="gray" specular="0" shininess="0.25" rgba="0.80848 0.80848 0.80848 1" />
+    <material name="metallic" specular="0" shininess="0.25" rgba="0.9 0.9 0.9 1" />
+    <mesh name="forearm_0" class="right_hand" content_type="model/obj" file="shared/third_party/mujoco_menagerie/shadow_hand/assets/forearm_0.obj" />
+    <mesh name="forearm_1" class="right_hand" content_type="model/obj" file="shared/third_party/mujoco_menagerie/shadow_hand/assets/forearm_1.obj" />
+    <mesh name="forearm_collision" class="right_hand" content_type="model/obj" file="shared/third_party/mujoco_menagerie/shadow_hand/assets/forearm_collision.obj" />
+    <mesh name="wrist" class="right_hand" content_type="model/obj" file="shared/third_party/mujoco_menagerie/shadow_hand/assets/wrist.obj" />
+    <mesh name="palm" class="right_hand" content_type="model/obj" file="shared/third_party/mujoco_menagerie/shadow_hand/assets/palm.obj" />
+    <mesh name="f_knuckle" class="right_hand" content_type="model/obj" file="shared/third_party/mujoco_menagerie/shadow_hand/assets/f_knuckle.obj" />
+    <mesh name="f_proximal" class="right_hand" content_type="model/obj" file="shared/third_party/mujoco_menagerie/shadow_hand/assets/f_proximal.obj" />
+    <mesh name="f_middle" class="right_hand" content_type="model/obj" file="shared/third_party/mujoco_menagerie/shadow_hand/assets/f_middle.obj" />
+    <mesh name="f_distal_pst" class="right_hand" content_type="model/obj" file="shared/third_party/mujoco_menagerie/shadow_hand/assets/f_distal_pst.obj" />
+    <mesh name="lf_metacarpal" class="right_hand" content_type="model/obj" file="shared/third_party/mujoco_menagerie/shadow_hand/assets/lf_metacarpal.obj" />
+    <mesh name="th_proximal" class="right_hand" content_type="model/obj" file="shared/third_party/mujoco_menagerie/shadow_hand/assets/th_proximal.obj" />
+    <mesh name="th_middle" class="right_hand" content_type="model/obj" file="shared/third_party/mujoco_menagerie/shadow_hand/assets/th_middle.obj" />
+    <mesh name="th_distal_pst" class="right_hand" content_type="model/obj" file="shared/third_party/mujoco_menagerie/shadow_hand/assets/th_distal_pst.obj" />
+  </asset>
+  <worldbody>
+    <body name="link0" childclass="panda">
+      <inertial pos="-0.041018 -0.00014 0.049974" quat="0.00630474 0.751245 0.00741775 0.659952" mass="0.629769" diaginertia="0.00430465 0.00387984 0.00313051" />
+      <geom class="panda/visual" pos="1.17961e-16 -3.33067e-16 -1.80411e-16" quat="1 0 0 0" material="off_white" mesh="link0_0" />
+      <geom class="panda/visual" pos="1.14492e-16 -3.19189e-16 -1.66533e-16" quat="1 0 0 0" material="dark_grey" mesh="link0_1" />
+      <geom class="panda/visual" quat="1 0 0 0" material="off_white" mesh="link0_2" />
+      <geom class="panda/visual" pos="1.21431e-16 3.60822e-16 -3.05311e-16" quat="1 0 0 0" material="dark_grey" mesh="link0_3" />
+      <geom class="panda/visual" pos="2.91434e-16 2.91434e-16 -2.15106e-16" quat="1 0 0 0" material="off_white" mesh="link0_4" />
+      <geom class="panda/visual" pos="3.95517e-16 -3.88578e-16 -2.42861e-16" quat="1 0 0 0" material="dark_grey" mesh="link0_5" />
+      <geom class="panda/visual" quat="1 0 0 0" material="white" mesh="link0_7" />
+      <geom class="panda/visual" pos="2.67147e-16 3.04932e-19 -4.71845e-16" quat="1 0 0 0" material="white" mesh="link0_8" />
+      <geom class="panda/visual" pos="1.56125e-16 4.57967e-16 -2.01228e-16" quat="1 0 0 0" material="dark_grey" mesh="link0_9" />
+      <geom class="panda/visual" pos="8.32667e-17 2.35922e-16 -1.17961e-16" quat="1 0 0 0" material="off_white" mesh="link0_10" />
+      <geom class="panda/visual" pos="-3.98986e-17 -2.498e-16 -1.66533e-16" quat="1 0 0 0" material="white" mesh="link0_11" />
+      <geom class="panda/collision" pos="2.70617e-16 8.23994e-18 -5.27356e-16" quat="1 0 0 0" mesh="link0_c" conaffinity="3" />
+      <body name="link1" pos="0 0 0.333">
+        <inertial pos="0.003875 0.002081 -0.04762" quat="0.711549 0.00634354 -0.0131122 0.702485" mass="4.97068" diaginertia="0.707137 0.703435 0.00852456" />
+        <joint name="joint1" />
+        <geom class="panda/visual" material="white" mesh="link1" />
+        <geom class="panda/collision" mesh="link1_c" conaffinity="3" />
+        <body name="link2" quat="0.707107 -0.707107 0 0">
+          <inertial pos="-0.003141 -0.02872 0.003495" quat="-0.168175 0.828366 -0.122878 0.520027" mass="0.646926" diaginertia="0.0310326 0.0283001 0.00273425" />
+          <joint name="joint2" range="-1.7628 1.7628" />
+          <geom class="panda/visual" pos="-1.43996e-20 3.05311e-16 -1.45717e-16" quat="1 0 0 0" material="white" mesh="link2" />
+          <geom class="panda/collision" quat="1 0 0 0" mesh="link2_c" conaffinity="3" />
+          <body name="link3" pos="0 -0.316 0" quat="0.707107 0.707107 0 0">
+            <inertial pos="0.027518 0.039252 -0.066502" quat="0.662769 -0.00678333 0.252053 0.705096" mass="3.2286" diaginertia="0.0415014 0.0414793 0.00124635" />
+            <joint name="joint3" />
+            <geom class="panda/visual" pos="-4.09395e-16 -2.39392e-16 3.60822e-16" quat="1 0 0 0" material="white" mesh="link3_0" />
+            <geom class="panda/visual" quat="1 0 0 0" material="white" mesh="link3_1" />
+            <geom class="panda/visual" quat="1 0 0 0" material="white" mesh="link3_2" />
+            <geom class="panda/visual" pos="-5.13478e-16 -5.27356e-16 2.68882e-17" quat="1 0 0 0" material="dark_grey" mesh="link3_3" />
+            <geom class="panda/collision" pos="-4.16334e-16 -2.32453e-16 3.53884e-16" quat="1 0 0 0" mesh="link3_c" conaffinity="3" />
+            <body name="link4" pos="0.0825 0 0" quat="0.707107 0.707107 0 0">
+              <inertial pos="-0.05317 0.104419 0.027454" quat="0.65058 0.529822 -0.0962034 0.535518" mass="3.5879" diaginertia="0.0349596 0.0281483 0.0106201" />
+              <joint name="joint4" range="-3.0718 -0.0698" />
+              <geom class="panda/visual" pos="1.59595e-16 -3.81639e-16 7.11237e-17" quat="1 0 0 0" material="white" mesh="link4_0" />
+              <geom class="panda/visual" pos="2.77556e-16 -2.56739e-16 -1.59595e-16" quat="1 0 0 0" material="white" mesh="link4_1" />
+              <geom class="panda/visual" pos="3.81639e-17 -3.03577e-17 -5.96745e-16" quat="1 0 0 0" material="dark_grey" mesh="link4_2" />
+              <geom class="panda/visual" quat="1 0 0 0" material="white" mesh="link4_3" />
+              <geom class="panda/collision" quat="1 0 0 0" mesh="link4_c" conaffinity="3" />
+              <body name="link5" pos="-0.0825 0.384 0" quat="0.707107 -0.707107 0 0">
+                <inertial pos="-0.011953 0.041065 -0.038437" quat="0.987313 -0.0121953 0.0719187 -0.141037" mass="1.22595" diaginertia="0.0367625 0.0288531 0.00803437" />
+                <joint name="joint5" />
+                <geom class="panda/visual" quat="1 0 0 0" material="dark_grey" mesh="link5_0" />
+                <geom class="panda/visual" pos="4.33681e-17 -4.57967e-16 4.996e-16" quat="1 0 0 0" material="white" mesh="link5_1" />
+                <geom class="panda/visual" material="white" mesh="link5_2" />
+                <geom class="panda/collision" pos="-3.79471e-18 -9.02056e-17 9.15934e-16" quat="1 0 0 0" mesh="link5_c0" conaffinity="3" />
+                <geom class="panda/collision" pos="-1.16552e-18 -1.80411e-16 2.63678e-16" quat="1 0 0 0" mesh="link5_c1" conaffinity="3" />
+                <geom class="panda/collision" pos="-5.96311e-19 -2.77556e-16 1.82146e-17" quat="1 0 0 0" mesh="link5_c2" conaffinity="3" />
+                <body name="link6" quat="0.707107 0.707107 0 0">
+                  <inertial pos="0.060149 -0.014117 -0.010517" quat="0.101075 0.59332 0.0287227 0.798079" mass="1.66656" diaginertia="0.00584276 0.00431037 0.00159787" />
+                  <joint name="joint6" range="-0.0175 3.7525" />
+                  <geom class="panda/visual" pos="-2.25514e-16 1.37043e-16 4.59702e-17" quat="1 0 0 0" material="off_white" mesh="link6_0" />
+                  <geom class="panda/visual" pos="-5.55654e-19 -8.67362e-18 -3.05311e-16" quat="1 0 0 0" material="white" mesh="link6_1" />
+                  <geom class="panda/visual" pos="-6.38378e-16 -4.30211e-16 3.57787e-18" quat="1 0 0 0" material="dark_grey" mesh="link6_2" />
+                  <geom class="panda/visual" pos="-3.19189e-16 -2.77556e-16 3.81639e-17" quat="1 0 0 0" material="white" mesh="link6_3" />
+                  <geom class="panda/visual" pos="-4.44089e-16 -3.33067e-16 1.69407e-20" quat="1 0 0 0" material="white" mesh="link6_4" />
+                  <geom class="panda/visual" pos="-2.77556e-16 -2.35922e-16 -3.29597e-17" quat="1 0 0 0" material="white" mesh="link6_5" />
+                  <geom class="panda/visual" pos="-5.13478e-16 -5.27356e-16 1.60936e-20" quat="1 0 0 0" material="white" mesh="link6_6" />
+                  <geom class="panda/visual" pos="-3.60822e-16 -4.71845e-16 7.67624e-22" quat="1 0 0 0" material="light_blue" mesh="link6_7" />
+                  <geom class="panda/visual" pos="-6.66134e-16 -4.16334e-16 7.19978e-21" quat="1 0 0 0" material="light_blue" mesh="link6_8" />
+                  <geom class="panda/visual" pos="6.50521e-18 8.94467e-19 -4.64906e-16" quat="1 0 0 0" material="dark_grey" mesh="link6_9" />
+                  <geom class="panda/visual" pos="-5.27356e-16 -4.44089e-16 3.65918e-19" quat="1 0 0 0" material="dark_grey" mesh="link6_10" />
+                  <geom class="panda/visual" pos="-3.46945e-16 -3.05311e-16 4.91279e-20" quat="1 0 0 0" material="white" mesh="link6_11" />
+                  <geom class="panda/visual" quat="1 0 0 0" material="green" mesh="link6_12" />
+                  <geom class="panda/visual" quat="1 0 0 0" material="white" mesh="link6_13" />
+                  <geom class="panda/visual" pos="-6.59195e-17 -1.11131e-18 -3.88578e-16" quat="1 0 0 0" material="dark_grey" mesh="link6_14" />
+                  <geom class="panda/visual" pos="-4.44089e-16 -3.60822e-16 1.25361e-19" quat="1 0 0 0" material="dark_grey" mesh="link6_15" />
+                  <geom class="panda/visual" pos="-5.96745e-16 -3.59955e-17 -8.50015e-17" quat="1 0 0 0" material="white" mesh="link6_16" />
+                  <geom class="panda/collision" pos="-4.30211e-16 -5.81132e-17 -5.20417e-17" quat="1 0 0 0" mesh="link6_c" conaffinity="3" />
+                  <body name="link7" pos="0.088 0 0" quat="0.707107 0.707107 0 0">
+                    <inertial pos="0.010517 -0.004252 0.061597" quat="0.992939 -0.0762041 0.0733595 -0.0537067" mass="0.735522" diaginertia="0.0127345 0.0101055 0.00451803" />
+                    <joint name="joint7" />
+                    <geom class="panda/visual" pos="-2.42861e-16 -2.42861e-16 -4.71845e-16" quat="1 0 0 0" material="white" mesh="link7_0" />
+                    <geom class="panda/visual" pos="-1.94289e-16 -5.20417e-17 -2.63678e-16" quat="1 0 0 0" material="dark_grey" mesh="link7_1" />
+                    <geom class="panda/visual" pos="1.66533e-16 1.66533e-16 -4.57967e-16" quat="1 0 0 0" material="dark_grey" mesh="link7_2" />
+                    <geom class="panda/visual" quat="1 0 0 0" material="dark_grey" mesh="link7_3" />
+                    <geom class="panda/visual" quat="1 0 0 0" material="dark_grey" mesh="link7_4" />
+                    <geom class="panda/visual" pos="-1.11022e-16 -4.02456e-16 -5.13478e-16" quat="1 0 0 0" material="dark_grey" mesh="link7_5" />
+                    <geom class="panda/visual" pos="-2.56739e-16 -2.56739e-16 -4.16334e-16" quat="1 0 0 0" material="dark_grey" mesh="link7_6" />
+                    <geom class="panda/visual" pos="-1.07997e-20 -3.79471e-19 -6.93889e-16" quat="1 0 0 0" material="white" mesh="link7_7" />
+                    <geom class="panda/collision" pos="-5.89806e-17 -5.89806e-17 -4.57967e-16" quat="1 0 0 0" mesh="link7_c" conaffinity="3" />
+                    <body name="attachment" pos="0 0 0.107" quat="0.382683 0 0 0.92388">
+                      <site name="attachment_site" />
+                      <body name="rh_forearm" childclass="right_hand" pos="0 0 0" quat="1 0 0 0">
+                        <inertial pos="0 0 0.09" mass="3" diaginertia="0.0138 0.0138 0.00744" />
+                        <geom class="plastic_visual" quat="1 0 0 0" material="gray" mesh="forearm_0" />
+                        <geom class="plastic_visual" pos="-2.38524e-18 -1.37643e-21 -2.77556e-16" quat="1 0 0 0" mesh="forearm_1" />
+                        <geom class="plastic_collision" type="mesh" mesh="forearm_collision" conaffinity="3" />
+                        <geom class="plastic_collision" size="0.035 0.035 0.035" pos="0.01 0 0.181" quat="0.380188 0.924909 0 0" type="box" conaffinity="3" />
+                        <body name="rh_wrist" pos="0.01 0 0.21301" quat="0.707107 0 0 0.707107">
+                          <inertial pos="0 0 0.029" quat="0.5 0.5 0.5 0.5" mass="0.1" diaginertia="6.4e-05 4.38e-05 3.5e-05" />
+                          <joint name="rh_WRJ2" class="wrist_y" />
+                          <geom class="plastic_visual" quat="1 0 0 0" material="metallic" mesh="wrist" />
+                          <geom class="plastic_collision" size="0.0135 0.015" quat="0.499998 0.5 0.5 -0.500002" type="cylinder" conaffinity="3" />
+                          <geom class="plastic_collision" size="0.011 0.005" pos="-0.026 0 0.034" quat="0.707107 0 0.707107 0" type="cylinder" conaffinity="3" />
+                          <geom class="plastic_collision" size="0.011 0.005" pos="0.031 0 0.034" quat="0.707107 0 0.707107 0" type="cylinder" conaffinity="3" />
+                          <geom class="plastic_collision" size="0.0135 0.009 0.005" pos="-0.021 0 0.011" quat="0.923879 0 0.382684 0" type="box" conaffinity="3" />
+                          <geom class="plastic_collision" size="0.0135 0.009 0.005" pos="0.026 0 0.01" quat="0.923879 0 -0.382684 0" type="box" conaffinity="3" />
+                          <body name="rh_palm" pos="0 0 0.034">
+                            <inertial pos="0 0 0.035" quat="0.707107 0 0 0.707107" mass="0.3" diaginertia="0.0005287 0.0003581 0.000191" />
+                            <joint name="rh_WRJ1" class="wrist_x" />
+                            <geom class="plastic_visual" quat="1 0 0 0" mesh="palm" />
+                            <geom name="palm_collision_1" class="plastic_collision" size="0.031 0.0035 0.049" pos="0.011 0.0085 0.038" type="box" conaffinity="3" />
+                            <geom name="palm_collision_2" class="plastic_collision" size="0.018 0.0085 0.049" pos="-0.002 -0.0035 0.038" type="box" conaffinity="3" />
+                            <geom name="palm_collision_3" class="plastic_collision" size="0.013 0.0085 0.005" pos="0.029 -0.0035 0.082" type="box" conaffinity="3" />
+                            <geom name="palm_collision_4" class="plastic_collision" size="0.013 0.007 0.009" pos="0.0265 -0.001 0.07" quat="0.987241 0.0990545 0.0124467 0.124052" type="box" conaffinity="3" />
+                            <geom name="palm_collision_5" class="plastic_collision" size="0.0105 0.0135 0.012" pos="0.0315 -0.0085 0.001" type="box" conaffinity="3" />
+                            <geom name="palm_collision_6" class="plastic_collision" size="0.011 0.0025 0.015" pos="0.0125 -0.015 0.004" quat="0.971338 0 0 -0.237703" type="box" conaffinity="3" />
+                            <geom name="palm_collision_7" class="plastic_collision" size="0.009 0.012 0.002" pos="0.011 0 0.089" type="box" conaffinity="3" />
+                            <geom name="palm_collision_8" class="plastic_collision" size="0.01 0.012 0.02" pos="-0.03 0 0.009" type="box" conaffinity="3" />
+                            <geom name="butt_bridge" size="0.003 0.018947" pos="0.0402573 -0.0184874 0.0927191" quat="0.355193 -0.384848 -0.851898 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.5 0.9 1" mass="0" />
+                            <site name="grasp_site" pos="0 -0.035 0.09" group="4" />
+                            <camera name="comparison" quat="0.735197 0.375187 0.564278 -0.0176104" pos="0.327929 -0.27505 0.149293" fovy="42" />
+                            <body name="rh_ffknuckle" pos="0.033 0 0.095">
+                              <inertial pos="0 0 0" quat="0.5 0.5 -0.5 0.5" mass="0.008" diaginertia="3.2e-07 2.6e-07 2.6e-07" />
+                              <joint name="rh_FFJ4" class="knuckle" />
+                              <geom class="plastic_visual" pos="0 0 0.0005" material="metallic" mesh="f_knuckle" />
+                              <geom class="plastic_collision" size="0.009 0.009" quat="0.707107 0 0.707107 0" type="cylinder" conaffinity="3" />
+                              <body name="rh_ffproximal">
+                                <inertial pos="0 0 0.0225" quat="0.707107 0 0 0.707107" mass="0.03" diaginertia="1e-05 9.8e-06 1.8e-06" />
+                                <joint name="rh_FFJ3" class="proximal" />
+                                <geom class="plastic_visual" quat="1 0 0 0" mesh="f_proximal" />
+                                <geom class="plastic_collision" size="0.009 0.02" pos="0 0 0.025" type="capsule" conaffinity="3" />
+                                <body name="rh_ffmiddle" pos="0 0 0.045">
+                                  <inertial pos="0 0 0.0125" quat="0.707107 0 0 0.707107" mass="0.017" diaginertia="2.7e-06 2.6e-06 8.7e-07" />
+                                  <joint name="rh_FFJ2" class="middle_distal" />
+                                  <geom class="plastic_visual" quat="1 0 0 0" mesh="f_middle" />
+                                  <geom class="plastic_collision" size="0.009 0.0125" pos="0 0 0.0125" type="capsule" conaffinity="3" />
+                                  <geom name="ring_index_0" size="0.0012 0.00172078" pos="0.0107308 0.00169959 0.014" quat="0.707107 0.698401 0.110616 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_1" size="0.0012 0.00172078" pos="0.0096804 0.00493241 0.014" quat="0.707107 0.630037 0.32102 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_2" size="0.0012 0.00172078" pos="0.00768241 0.00768241 0.014" quat="0.707107 0.5 0.5 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_3" size="0.0012 0.00172078" pos="0.00493241 0.0096804 0.014" quat="0.707107 0.32102 0.630037 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_4" size="0.0012 0.00172078" pos="0.00169959 0.0107308 0.014" quat="0.707107 0.110616 0.698401 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_5" size="0.0012 0.00172078" pos="-0.00169959 0.0107308 0.014" quat="0.707107 -0.110616 0.698401 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_6" size="0.0012 0.00172078" pos="-0.00493241 0.0096804 0.014" quat="0.707107 -0.32102 0.630037 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_7" size="0.0012 0.00172078" pos="-0.00768241 0.00768241 0.014" quat="0.707107 -0.5 0.5 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_8" size="0.0012 0.00172078" pos="-0.0096804 0.00493241 0.014" quat="0.707107 -0.630037 0.32102 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_9" size="0.0012 0.00172078" pos="-0.0107308 0.00169959 0.014" quat="0.707107 -0.698401 0.110616 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_10" size="0.0012 0.00172078" pos="-0.0107308 -0.00169959 0.014" quat="0.707107 -0.698401 -0.110616 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_11" size="0.0012 0.00172078" pos="-0.0096804 -0.00493241 0.014" quat="0.707107 -0.630037 -0.32102 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_12" size="0.0012 0.00172078" pos="-0.00768241 -0.00768241 0.014" quat="0.707107 -0.5 -0.5 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_13" size="0.0012 0.00172078" pos="-0.00493241 -0.0096804 0.014" quat="0.707107 -0.32102 -0.630037 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_14" size="0.0012 0.00172078" pos="-0.00169959 -0.0107308 0.014" quat="0.707107 -0.110616 -0.698401 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_15" size="0.0012 0.00172078" pos="0.00169959 -0.0107308 0.014" quat="0.707107 0.110616 -0.698401 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_16" size="0.0012 0.00172078" pos="0.00493241 -0.0096804 0.014" quat="0.707107 0.32102 -0.630037 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_17" size="0.0012 0.00172078" pos="0.00768241 -0.00768241 0.014" quat="0.707107 0.5 -0.5 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_18" size="0.0012 0.00172078" pos="0.0096804 -0.00493241 0.014" quat="0.707107 0.630037 -0.32102 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <geom name="ring_index_19" size="0.0012 0.00172078" pos="0.0107308 -0.00169959 0.014" quat="0.707107 0.698401 -0.110616 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                  <site name="finger_index" size="0.001" pos="0 0 0.014" rgba="0 0 0 0" />
+                                  <body name="rh_ffdistal" pos="0 0 0.025">
+                                    <inertial pos="0 0 0.0130769" quat="0.707107 0 0 0.707107" mass="0.013" diaginertia="1.28092e-06 1.12092e-06 5.3e-07" />
+                                    <joint name="rh_FFJ1" class="middle_distal" />
+                                    <geom class="plastic_visual" quat="1 0 0 0" mesh="f_distal_pst" />
+                                    <geom class="plastic_collision" quat="1 0 0 0" type="mesh" mesh="f_distal_pst" conaffinity="3" />
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                            <body name="rh_mfknuckle" pos="0.011 0 0.099">
+                              <inertial pos="0 0 0" quat="0.5 0.5 -0.5 0.5" mass="0.008" diaginertia="3.2e-07 2.6e-07 2.6e-07" />
+                              <joint name="rh_MFJ4" class="knuckle" />
+                              <geom class="plastic_visual" pos="0 0 0.0005" material="metallic" mesh="f_knuckle" />
+                              <geom class="plastic_collision" size="0.009 0.009" quat="0.707107 0 0.707107 0" type="cylinder" conaffinity="3" />
+                              <body name="rh_mfproximal">
+                                <inertial pos="0 0 0.0225" quat="0.707107 0 0 0.707107" mass="0.03" diaginertia="1e-05 9.8e-06 1.8e-06" />
+                                <joint name="rh_MFJ3" class="proximal" />
+                                <geom class="plastic_visual" quat="1 0 0 0" mesh="f_proximal" />
+                                <geom class="plastic_collision" size="0.009 0.02" pos="0 0 0.025" type="capsule" conaffinity="3" />
+                                <body name="rh_mfmiddle" pos="0 0 0.045">
+                                  <inertial pos="0 0 0.0125" quat="0.707107 0 0 0.707107" mass="0.017" diaginertia="2.7e-06 2.6e-06 8.7e-07" />
+                                  <joint name="rh_MFJ2" class="middle_distal" />
+                                  <geom class="plastic_visual" quat="1 0 0 0" mesh="f_middle" />
+                                  <geom class="plastic_collision" size="0.009 0.0125" pos="0 0 0.0125" type="capsule" conaffinity="3" />
+                                  <body name="rh_mfdistal" pos="0 0 0.025">
+                                    <inertial pos="0 0 0.0130769" quat="0.707107 0 0 0.707107" mass="0.013" diaginertia="1.28092e-06 1.12092e-06 5.3e-07" />
+                                    <joint name="rh_MFJ1" class="middle_distal" />
+                                    <geom class="plastic_visual" quat="1 0 0 0" mesh="f_distal_pst" />
+                                    <geom class="plastic_collision" quat="1 0 0 0" type="mesh" mesh="f_distal_pst" conaffinity="3" />
+                                    <geom name="ring_middle_0" size="0.0012 0.00172078" pos="0.0107308 0.00169959 0.012" quat="0.707107 0.698401 0.110616 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_1" size="0.0012 0.00172078" pos="0.0096804 0.00493241 0.012" quat="0.707107 0.630037 0.32102 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_2" size="0.0012 0.00172078" pos="0.00768241 0.00768241 0.012" quat="0.707107 0.5 0.5 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_3" size="0.0012 0.00172078" pos="0.00493241 0.0096804 0.012" quat="0.707107 0.32102 0.630037 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_4" size="0.0012 0.00172078" pos="0.00169959 0.0107308 0.012" quat="0.707107 0.110616 0.698401 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_5" size="0.0012 0.00172078" pos="-0.00169959 0.0107308 0.012" quat="0.707107 -0.110616 0.698401 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_6" size="0.0012 0.00172078" pos="-0.00493241 0.0096804 0.012" quat="0.707107 -0.32102 0.630037 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_7" size="0.0012 0.00172078" pos="-0.00768241 0.00768241 0.012" quat="0.707107 -0.5 0.5 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_8" size="0.0012 0.00172078" pos="-0.0096804 0.00493241 0.012" quat="0.707107 -0.630037 0.32102 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_9" size="0.0012 0.00172078" pos="-0.0107308 0.00169959 0.012" quat="0.707107 -0.698401 0.110616 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_10" size="0.0012 0.00172078" pos="-0.0107308 -0.00169959 0.012" quat="0.707107 -0.698401 -0.110616 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_11" size="0.0012 0.00172078" pos="-0.0096804 -0.00493241 0.012" quat="0.707107 -0.630037 -0.32102 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_12" size="0.0012 0.00172078" pos="-0.00768241 -0.00768241 0.012" quat="0.707107 -0.5 -0.5 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_13" size="0.0012 0.00172078" pos="-0.00493241 -0.0096804 0.012" quat="0.707107 -0.32102 -0.630037 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_14" size="0.0012 0.00172078" pos="-0.00169959 -0.0107308 0.012" quat="0.707107 -0.110616 -0.698401 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_15" size="0.0012 0.00172078" pos="0.00169959 -0.0107308 0.012" quat="0.707107 0.110616 -0.698401 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_16" size="0.0012 0.00172078" pos="0.00493241 -0.0096804 0.012" quat="0.707107 0.32102 -0.630037 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_17" size="0.0012 0.00172078" pos="0.00768241 -0.00768241 0.012" quat="0.707107 0.5 -0.5 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_18" size="0.0012 0.00172078" pos="0.0096804 -0.00493241 0.012" quat="0.707107 0.630037 -0.32102 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <geom name="ring_middle_19" size="0.0012 0.00172078" pos="0.0107308 -0.00169959 0.012" quat="0.707107 0.698401 -0.110616 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="0" />
+                                    <site name="finger_middle" size="0.001" pos="0 0 0.012" rgba="0 0 0 0" />
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                            <body name="rh_rfknuckle" pos="-0.011 0 0.095">
+                              <inertial pos="0 0 0" quat="0.5 0.5 -0.5 0.5" mass="0.008" diaginertia="3.2e-07 2.6e-07 2.6e-07" />
+                              <joint name="rh_RFJ4" class="knuckle" axis="0 1 0" />
+                              <geom class="plastic_visual" pos="0 0 0.0005" material="metallic" mesh="f_knuckle" />
+                              <geom class="plastic_collision" size="0.009 0.009" quat="0.707107 0 0.707107 0" type="cylinder" conaffinity="3" />
+                              <body name="rh_rfproximal">
+                                <inertial pos="0 0 0.0225" quat="0.707107 0 0 0.707107" mass="0.03" diaginertia="1e-05 9.8e-06 1.8e-06" />
+                                <joint name="rh_RFJ3" class="proximal" />
+                                <geom class="plastic_visual" quat="1 0 0 0" mesh="f_proximal" />
+                                <geom class="plastic_collision" size="0.009 0.02" pos="0 0 0.025" type="capsule" conaffinity="3" />
+                                <body name="rh_rfmiddle" pos="0 0 0.045">
+                                  <inertial pos="0 0 0.0125" quat="0.707107 0 0 0.707107" mass="0.017" diaginertia="2.7e-06 2.6e-06 8.7e-07" />
+                                  <joint name="rh_RFJ2" class="middle_distal" />
+                                  <geom class="plastic_visual" quat="1 0 0 0" mesh="f_middle" />
+                                  <geom class="plastic_collision" size="0.009 0.0125" pos="0 0 0.0125" type="capsule" conaffinity="3" />
+                                  <body name="rh_rfdistal" pos="0 0 0.025">
+                                    <inertial pos="0 0 0.0130769" quat="0.707107 0 0 0.707107" mass="0.013" diaginertia="1.28092e-06 1.12092e-06 5.3e-07" />
+                                    <joint name="rh_RFJ1" class="middle_distal" />
+                                    <geom class="plastic_visual" quat="1 0 0 0" mesh="f_distal_pst" />
+                                    <geom class="plastic_collision" quat="1 0 0 0" type="mesh" mesh="f_distal_pst" conaffinity="3" />
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                            <body name="rh_lfmetacarpal" pos="-0.033 0 0.02071">
+                              <inertial pos="0 0 0.04" quat="0.707107 0 0 0.707107" mass="0.03" diaginertia="1.638e-05 1.45e-05 4.272e-06" />
+                              <joint name="rh_LFJ5" class="metacarpal" axis="0.573576 0 0.819152" />
+                              <geom class="plastic_visual" quat="1 0 0 0" mesh="lf_metacarpal" />
+                              <geom class="plastic_collision" size="0.011 0.012 0.025" pos="0.002 0 0.033" type="box" conaffinity="3" />
+                              <body name="rh_lfknuckle" pos="0 0 0.06579">
+                                <inertial pos="0 0 0" quat="0.5 0.5 -0.5 0.5" mass="0.008" diaginertia="3.2e-07 2.6e-07 2.6e-07" />
+                                <joint name="rh_LFJ4" class="knuckle" axis="0 1 0" />
+                                <geom class="plastic_visual" pos="0 0 0.0005" material="metallic" mesh="f_knuckle" />
+                                <geom class="plastic_collision" size="0.009 0.009" quat="0.707107 0 0.707107 0" type="cylinder" conaffinity="3" />
+                                <body name="rh_lfproximal">
+                                  <inertial pos="0 0 0.0225" quat="0.707107 0 0 0.707107" mass="0.03" diaginertia="1e-05 9.8e-06 1.8e-06" />
+                                  <joint name="rh_LFJ3" class="proximal" />
+                                  <geom class="plastic_visual" quat="1 0 0 0" mesh="f_proximal" />
+                                  <geom class="plastic_collision" size="0.009 0.02" pos="0 0 0.025" type="capsule" conaffinity="3" />
+                                  <body name="rh_lfmiddle" pos="0 0 0.045">
+                                    <inertial pos="0 0 0.0125" quat="0.707107 0 0 0.707107" mass="0.017" diaginertia="2.7e-06 2.6e-06 8.7e-07" />
+                                    <joint name="rh_LFJ2" class="middle_distal" />
+                                    <geom class="plastic_visual" quat="1 0 0 0" mesh="f_middle" />
+                                    <geom class="plastic_collision" size="0.009 0.0125" pos="0 0 0.0125" type="capsule" conaffinity="3" />
+                                    <body name="rh_lfdistal" pos="0 0 0.025">
+                                      <inertial pos="0 0 0.0130769" quat="0.707107 0 0 0.707107" mass="0.013" diaginertia="1.28092e-06 1.12092e-06 5.3e-07" />
+                                      <joint name="rh_LFJ1" class="middle_distal" />
+                                      <geom class="plastic_visual" quat="1 0 0 0" mesh="f_distal_pst" />
+                                      <geom class="plastic_collision" quat="1 0 0 0" type="mesh" mesh="f_distal_pst" conaffinity="3" />
+                                    </body>
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                            <body name="rh_thbase" pos="0.034 -0.00858 0.029" quat="0.92388 0 0.382683 0">
+                              <inertial pos="0 0 0" mass="0.01" diaginertia="1.6e-07 1.6e-07 1.6e-07" />
+                              <joint name="rh_THJ5" class="thbase" />
+                              <geom class="plastic_collision" size="0.013" conaffinity="3" />
+                              <body name="rh_thproximal">
+                                <inertial pos="0 0 0.019" mass="0.04" diaginertia="1.36e-05 1.36e-05 3.13e-06" />
+                                <joint name="rh_THJ4" class="thproximal" />
+                                <geom class="plastic_visual" mesh="th_proximal" />
+                                <geom class="plastic_collision" size="0.0105 0.009" pos="0 0 0.02" type="capsule" conaffinity="3" />
+                                <body name="rh_thhub" pos="0 0 0.038">
+                                  <inertial pos="0 0 0" mass="0.005" diaginertia="1e-06 1e-06 3e-07" />
+                                  <joint name="rh_THJ3" class="thhub" />
+                                  <geom class="plastic_collision" size="0.011" conaffinity="3" />
+                                  <body name="rh_thmiddle">
+                                    <inertial pos="0 0 0.016" mass="0.02" diaginertia="5.1e-06 5.1e-06 1.21e-06" />
+                                    <joint name="rh_THJ2" class="thmiddle" />
+                                    <geom class="plastic_visual" mesh="th_middle" />
+                                    <geom class="plastic_collision" size="0.009 0.009" pos="0 0 0.012" type="capsule" conaffinity="3" />
+                                    <geom class="plastic_collision" size="0.01" pos="0 0 0.03" conaffinity="3" />
+                                    <body name="rh_thdistal" pos="0 0 0.032" quat="0.707107 0 0 -0.707107">
+                                      <inertial pos="0 0 0.0145588" quat="0.707107 0 0 0.707107" mass="0.017" diaginertia="2.37794e-06 2.27794e-06 1e-06" />
+                                      <joint name="rh_THJ1" class="thdistal" />
+                                      <geom class="plastic_visual" quat="1 0 0 0" mesh="th_distal_pst" />
+                                      <geom class="plastic_collision" quat="1 0 0 0" type="mesh" mesh="th_distal_pst" conaffinity="3" />
+                                    </body>
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                            <body name="stickA" pos="0.0287911 -0.0133074 0.0785529" quat="0.895096 0.163537 -0.408045 0.0745511">
+                              <geom name="A" size="0.0025 0.11" pos="0 0 0.11" quat="0 1 0 0" type="capsule" rgba="0.8 0.55 0.22 1" mass="0.005" conaffinity="3" />
+                              <geom name="ring_support_visual" size="0.0026 0.005" pos="0 0 0.0583722" quat="0 1 0 0" type="capsule" contype="0" conaffinity="0" rgba="0.2 0.55 0.9 1" mass="1e-05" />
+                              <site name="tipA" size="0.001" pos="0 0 0.22" rgba="0 0 0 0" />
+                            </body>
+                            <body name="stickB" pos="0.0517236 -0.0236673 0.106885" quat="0.85766 0.145236 -0.486357 0.08236">
+                              <joint name="hinge" range="0.06 0.8" armature="5e-05" damping="0.005" axis="-0.513347 0.282547 0.810334" />
+                              <geom name="B" size="0.0025 0.11" pos="0 0 0.11" quat="0 1 0 0" type="capsule" rgba="0.8 0.55 0.22 1" mass="0.005" conaffinity="3" />
+                              <site name="tipB" size="0.001" pos="0 0 0.22" rgba="0 0 0 0" />
+                              <site name="rod_index" size="0.001" pos="0.0129175 -0.00521453 0.0365517" rgba="0 0 0 0" />
+                              <site name="rod_middle" size="0.001" pos="0.00257339 -0.0121983 0.0542317" rgba="0 0 0 0" />
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="table" size=".065 .065 .01" type="plane" group="3" friction="0.4" rgba="0.65 0.7 0.75 1" pos="0 0 .5" contype="0" conaffinity="2" />
+    <light pos="0 -1 2" diffuse="0.9 0.9 0.9" />
+    <body name="bean" pos="0 0 .506">
+      <joint type="free" />
+      <geom name="bean" size="0.005 0.004 0.00325" type="ellipsoid" rgba="0.9 0.12 0.05 1" mass="0.0008" conaffinity="0" contype="2" />
+    </body>
+    <geom name="table_solid" size=".065 .065 .025" type="box" group="0" friction="0.4" rgba="0.65 0.7 0.75 1" pos="0 0 .475" conaffinity="1" />
+    <geom name="floor" type="plane" size="2 2 .01" pos="0 0 -.06" rgba=".8 .82 .85 1" friction=".4 .005 .0001" />
+    <camera name="wide" pos="1.5 -1.5 1.2" xyaxes="1 1 0 -.4 .4 1" fovy="45" />
+  </worldbody>
+  <contact>
+    <exclude body1="link0" body2="link1" />
+    <pair geom1="A" geom2="B" friction="0.5 0.5" solref="0.004" solimp="0.95 0.99" />
+    <pair geom1="palm_collision_1" geom2="B" friction="0.5 0.5" solref="0.004" solimp="0.95 0.99" />
+    <pair geom1="palm_collision_2" geom2="B" friction="0.5 0.5" solref="0.004" solimp="0.95 0.99" />
+    <pair geom1="palm_collision_3" geom2="B" friction="0.5 0.5" solref="0.004" solimp="0.95 0.99" />
+    <pair geom1="palm_collision_4" geom2="B" friction="0.5 0.5" solref="0.004" solimp="0.95 0.99" />
+    <pair geom1="palm_collision_5" geom2="B" friction="0.5 0.5" solref="0.004" solimp="0.95 0.99" />
+    <pair geom1="palm_collision_6" geom2="B" friction="0.5 0.5" solref="0.004" solimp="0.95 0.99" />
+    <pair geom1="palm_collision_7" geom2="B" friction="0.5 0.5" solref="0.004" solimp="0.95 0.99" />
+    <pair geom1="palm_collision_8" geom2="B" friction="0.5 0.5" solref="0.004" solimp="0.95 0.99" />
+    <exclude body1="rh_forearm" body2="rh_wrist" />
+    <exclude body1="rh_thproximal" body2="rh_thmiddle" />
+    <exclude body1="rh_palm" body2="stickA" />
+    <exclude body1="rh_ffmiddle" body2="stickB" />
+    <exclude body1="rh_mfdistal" body2="stickB" />
+  </contact>
+  <tendon>
+    <fixed name="rh_FFJ0" springlength="0">
+      <joint joint="rh_FFJ2" coef="1" />
+      <joint joint="rh_FFJ1" coef="1" />
+    </fixed>
+    <fixed name="rh_MFJ0" springlength="0">
+      <joint joint="rh_MFJ2" coef="1" />
+      <joint joint="rh_MFJ1" coef="1" />
+    </fixed>
+    <fixed name="rh_RFJ0" springlength="0">
+      <joint joint="rh_RFJ2" coef="1" />
+      <joint joint="rh_RFJ1" coef="1" />
+    </fixed>
+    <fixed name="rh_LFJ0" springlength="0">
+      <joint joint="rh_LFJ2" coef="1" />
+      <joint joint="rh_LFJ1" coef="1" />
+    </fixed>
+  </tendon>
+  <actuator>
+    <general name="actuator1" class="panda" joint="joint1" gainprm="4500" biasprm="0 -4500 -450" />
+    <general name="actuator2" class="panda" joint="joint2" ctrlrange="-1.7628 1.7628" gainprm="4500" biasprm="0 -4500 -450" />
+    <general name="actuator3" class="panda" joint="joint3" gainprm="3500" biasprm="0 -3500 -350" />
+    <general name="actuator4" class="panda" joint="joint4" ctrlrange="-3.0718 -0.0698" gainprm="3500" biasprm="0 -3500 -350" />
+    <general name="actuator5" class="panda" joint="joint5" forcerange="-12 12" gainprm="2000" biasprm="0 -2000 -200" />
+    <general name="actuator6" class="panda" joint="joint6" ctrlrange="-0.0175 3.7525" forcerange="-12 12" gainprm="2000" biasprm="0 -2000 -200" />
+    <general name="actuator7" class="panda" joint="joint7" forcerange="-12 12" gainprm="2000" biasprm="0 -2000 -200" />
+    <general name="rh_A_WRJ2" class="wrist_y" joint="rh_WRJ2" />
+    <general name="rh_A_WRJ1" class="wrist_x" joint="rh_WRJ1" />
+    <general name="rh_A_THJ5" class="thbase" joint="rh_THJ5" gainprm="4" biasprm="0 -4" />
+    <general name="rh_A_THJ4" class="thproximal" joint="rh_THJ4" gainprm="4" biasprm="0 -4" />
+    <general name="rh_A_THJ3" class="thhub" joint="rh_THJ3" gainprm="2" biasprm="0 -2" />
+    <general name="rh_A_THJ2" class="thmiddle" joint="rh_THJ2" gainprm="3" biasprm="0 -3" />
+    <general name="rh_A_THJ1" class="thdistal" joint="rh_THJ1" gainprm="3" biasprm="0 -3" />
+    <general name="rh_A_FFJ4" class="knuckle" joint="rh_FFJ4" />
+    <general name="rh_A_FFJ3" class="proximal" joint="rh_FFJ3" gainprm="4" biasprm="0 -4" />
+    <general name="rh_A_FFJ0" class="middle_distal" tendon="rh_FFJ0" gainprm="4" biasprm="0 -4" />
+    <general name="rh_A_MFJ4" class="knuckle" joint="rh_MFJ4" />
+    <general name="rh_A_MFJ3" class="proximal" joint="rh_MFJ3" gainprm="4" biasprm="0 -4" />
+    <general name="rh_A_MFJ0" class="middle_distal" tendon="rh_MFJ0" gainprm="4" biasprm="0 -4" />
+    <general name="rh_A_RFJ4" class="knuckle" joint="rh_RFJ4" />
+    <general name="rh_A_RFJ3" class="proximal" joint="rh_RFJ3" />
+    <general name="rh_A_RFJ0" class="middle_distal" tendon="rh_RFJ0" />
+    <general name="rh_A_LFJ5" class="metacarpal" joint="rh_LFJ5" />
+    <general name="rh_A_LFJ4" class="knuckle" joint="rh_LFJ4" />
+    <general name="rh_A_LFJ3" class="proximal" joint="rh_LFJ3" />
+    <general name="rh_A_LFJ0" class="middle_distal" tendon="rh_LFJ0" />
+  </actuator>
+  <option timestep="0.0005" impratio="10" integrator="implicitfast" cone="elliptic" />
+  <visual>
+    <global offwidth="960" offheight="720" />
+    <headlight ambient="0.5 0.5 0.5" diffuse="0.8 0.8 0.8" />
+  </visual>
+  <equality>
+    <joint name="curl_RF" joint1="rh_RFJ1" joint2="rh_RFJ2" solref="0.004" solimp="0.95 0.99" />
+    <joint name="curl_LF" joint1="rh_LFJ1" joint2="rh_LFJ2" solref="0.004" solimp="0.95 0.99" />
+    <joint name="index_distal_coupling" joint1="rh_FFJ1" joint2="rh_FFJ2" polycoef="0 0.35 0 0 0" solref="0.004" solimp="0.95 0.99" />
+    <joint name="brace_WRJ1" joint1="rh_WRJ1" polycoef=".488 0 0 0 0" solref="0.004" solimp="0.95 0.99" />
+    <joint name="brace_WRJ2" joint1="rh_WRJ2" polycoef=".174 0 0 0 0" solref="0.004" solimp="0.95 0.99" />
+    <connect name="ring_index" site1="rod_index" site2="finger_index" solref="0.004" solimp="0.95 0.99" />
+    <connect name="ring_middle" site1="rod_middle" site2="finger_middle" solref="0.004" solimp="0.95 0.99" />
+  </equality>
+</mujoco>

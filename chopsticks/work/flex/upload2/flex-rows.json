@@ -1,0 +1,3210 @@
+[
+{
+"said": "among the green beans, pick the closest one to the plate",
+"text": "among the green beans, pick the closest one to the plate"
+},
+{
+"said": "among the green beans, pick the farthest one from the plate",
+"text": "among the green beans, pick the farthest one from the plate"
+},
+{
+"said": "among the green beans, pick the one furthest left",
+"text": "among the green beans, pick the one furthest left"
+},
+{
+"said": "among the green beans, pick the one furthest right",
+"text": "among the green beans, pick the one furthest right"
+},
+{
+"said": "among the green beans, pick the one nearest the back",
+"text": "among the green beans, pick the one nearest the back"
+},
+{
+"said": "among the green beans, pick the one nearest the front",
+"text": "among the green beans, pick the one nearest the front"
+},
+{
+"said": "among the red beans, pick the closest one to the plate",
+"text": "among the red beans, pick the closest one to the plate"
+},
+{
+"said": "among the red beans, pick the farthest one from the plate",
+"text": "among the red beans, pick the farthest one from the plate"
+},
+{
+"said": "among the red beans, pick the one furthest left",
+"text": "among the red beans, pick the one furthest left"
+},
+{
+"said": "among the red beans, pick the one furthest right",
+"text": "among the red beans, pick the one furthest right"
+},
+{
+"said": "among the red beans, pick the one nearest the back",
+"text": "among the red beans, pick the one nearest the back"
+},
+{
+"said": "among the red beans, pick the one nearest the front",
+"text": "among the red beans, pick the one nearest the front"
+},
+{
+"said": "among the white beans, pick the closest one to the plate",
+"text": "among the white beans, pick the closest one to the plate"
+},
+{
+"said": "among the white beans, pick the farthest one from the plate",
+"text": "among the white beans, pick the farthest one from the plate"
+},
+{
+"said": "among the white beans, pick the one furthest left",
+"text": "among the white beans, pick the one furthest left"
+},
+{
+"said": "among the white beans, pick the one furthest right",
+"text": "among the white beans, pick the one furthest right"
+},
+{
+"said": "among the white beans, pick the one nearest the back",
+"text": "among the white beans, pick the one nearest the back"
+},
+{
+"said": "among the white beans, pick the one nearest the front",
+"text": "among the white beans, pick the one nearest the front"
+},
+{
+"said": "any bean is fine except the green ones",
+"text": "any bean is fine except the green ones"
+},
+{
+"said": "any bean is fine except the red ones",
+"text": "any bean is fine except the red ones"
+},
+{
+"said": "any bean is fine except the white ones",
+"text": "any bean is fine except the white ones"
+},
+{
+"said": "any green bean is fine",
+"text": "any green bean is fine"
+},
+{
+"said": "any red bean is fine",
+"text": "any red bean is fine"
+},
+{
+"said": "any white bean is fine",
+"text": "any white bean is fine"
+},
+{
+"said": "anything will do as long as it is not green",
+"text": "anything will do as long as it is not green"
+},
+{
+"said": "anything will do as long as it is not red",
+"text": "anything will do as long as it is not red"
+},
+{
+"said": "anything will do as long as it is not white",
+"text": "anything will do as long as it is not white"
+},
+{
+"said": "bring me a bean with a unique color",
+"text": "bring me a bean with a unique color"
+},
+{
+"said": "bring me a green bean",
+"text": "bring me a green bean"
+},
+{
+"said": "bring me a red bean",
+"text": "bring me a red bean"
+},
+{
+"said": "bring me a white bean",
+"text": "bring me a white bean"
+},
+{
+"said": "bring me any bean except a green one",
+"text": "bring me any bean except a green one"
+},
+{
+"said": "bring me any bean except a red one",
+"text": "bring me any bean except a red one"
+},
+{
+"said": "bring me any bean except a white one",
+"text": "bring me any bean except a white one"
+},
+{
+"said": "bring me the frontmost green bean",
+"text": "bring me the frontmost green bean"
+},
+{
+"said": "bring me the frontmost red bean",
+"text": "bring me the frontmost red bean"
+},
+{
+"said": "bring me the frontmost white bean",
+"text": "bring me the frontmost white bean"
+},
+{
+"said": "bring me the green bean closest to the plate",
+"text": "bring me the green bean closest to the plate"
+},
+{
+"said": "bring me the green bean farthest from the plate",
+"text": "bring me the green bean farthest from the plate"
+},
+{
+"said": "bring me the leftmost green bean",
+"text": "bring me the leftmost green bean"
+},
+{
+"said": "bring me the leftmost red bean",
+"text": "bring me the leftmost red bean"
+},
+{
+"said": "bring me the leftmost white bean",
+"text": "bring me the leftmost white bean"
+},
+{
+"said": "bring me the rearmost green bean",
+"text": "bring me the rearmost green bean"
+},
+{
+"said": "bring me the rearmost red bean",
+"text": "bring me the rearmost red bean"
+},
+{
+"said": "bring me the rearmost white bean",
+"text": "bring me the rearmost white bean"
+},
+{
+"said": "bring me the red bean closest to the plate",
+"text": "bring me the red bean closest to the plate"
+},
+{
+"said": "bring me the red bean farthest from the plate",
+"text": "bring me the red bean farthest from the plate"
+},
+{
+"said": "bring me the rightmost green bean",
+"text": "bring me the rightmost green bean"
+},
+{
+"said": "bring me the rightmost red bean",
+"text": "bring me the rightmost red bean"
+},
+{
+"said": "bring me the rightmost white bean",
+"text": "bring me the rightmost white bean"
+},
+{
+"said": "bring me the white bean closest to the plate",
+"text": "bring me the white bean closest to the plate"
+},
+{
+"said": "bring me the white bean farthest from the plate",
+"text": "bring me the white bean farthest from the plate"
+},
+{
+"said": "choose a bean other than a green bean",
+"text": "choose a bean other than a green bean"
+},
+{
+"said": "choose a bean other than a red bean",
+"text": "choose a bean other than a red bean"
+},
+{
+"said": "choose a bean other than a white bean",
+"text": "choose a bean other than a white bean"
+},
+{
+"said": "choose a bean whose color belongs to just one bean",
+"text": "choose a bean whose color belongs to just one bean"
+},
+{
+"said": "choose a bean with no other bean of the same color",
+"text": "choose a bean with no other bean of the same color"
+},
+{
+"said": "choose a green bean",
+"text": "choose a green bean"
+},
+{
+"said": "choose a red bean",
+"text": "choose a red bean"
+},
+{
+"said": "choose a white bean",
+"text": "choose a white bean"
+},
+{
+"said": "choose one of the green beans",
+"text": "choose one of the green beans"
+},
+{
+"said": "choose one of the red beans",
+"text": "choose one of the red beans"
+},
+{
+"said": "choose one of the white beans",
+"text": "choose one of the white beans"
+},
+{
+"said": "choose one that is green",
+"text": "choose one that is green"
+},
+{
+"said": "choose one that is red",
+"text": "choose one that is red"
+},
+{
+"said": "choose one that is white",
+"text": "choose one that is white"
+},
+{
+"said": "choose the green bean at the very back",
+"text": "choose the green bean at the very back"
+},
+{
+"said": "choose the green bean at the very front",
+"text": "choose the green bean at the very front"
+},
+{
+"said": "choose the green bean with the longest distance to the plate",
+"text": "choose the green bean with the longest distance to the plate"
+},
+{
+"said": "choose the green bean with the shortest distance to the plate",
+"text": "choose the green bean with the shortest distance to the plate"
+},
+{
+"said": "choose the leftmost green one",
+"text": "choose the leftmost green one"
+},
+{
+"said": "choose the leftmost red one",
+"text": "choose the leftmost red one"
+},
+{
+"said": "choose the leftmost white one",
+"text": "choose the leftmost white one"
+},
+{
+"said": "choose the lone bean of its color",
+"text": "choose the lone bean of its color"
+},
+{
+"said": "choose the red bean at the very back",
+"text": "choose the red bean at the very back"
+},
+{
+"said": "choose the red bean at the very front",
+"text": "choose the red bean at the very front"
+},
+{
+"said": "choose the red bean with the longest distance to the plate",
+"text": "choose the red bean with the longest distance to the plate"
+},
+{
+"said": "choose the red bean with the shortest distance to the plate",
+"text": "choose the red bean with the shortest distance to the plate"
+},
+{
+"said": "choose the rightmost green one",
+"text": "choose the rightmost green one"
+},
+{
+"said": "choose the rightmost red one",
+"text": "choose the rightmost red one"
+},
+{
+"said": "choose the rightmost white one",
+"text": "choose the rightmost white one"
+},
+{
+"said": "choose the white bean at the very back",
+"text": "choose the white bean at the very back"
+},
+{
+"said": "choose the white bean at the very front",
+"text": "choose the white bean at the very front"
+},
+{
+"said": "choose the white bean with the longest distance to the plate",
+"text": "choose the white bean with the longest distance to the plate"
+},
+{
+"said": "choose the white bean with the shortest distance to the plate",
+"text": "choose the white bean with the shortest distance to the plate"
+},
+{
+"said": "collect one bean, leaving the green ones alone",
+"text": "collect one bean, leaving the green ones alone"
+},
+{
+"said": "collect one bean, leaving the red ones alone",
+"text": "collect one bean, leaving the red ones alone"
+},
+{
+"said": "collect one bean, leaving the white ones alone",
+"text": "collect one bean, leaving the white ones alone"
+},
+{
+"said": "collect one green bean",
+"text": "collect one green bean"
+},
+{
+"said": "collect one red bean",
+"text": "collect one red bean"
+},
+{
+"said": "collect one white bean",
+"text": "collect one white bean"
+},
+{
+"said": "collect the bean that has a color of its own",
+"text": "collect the bean that has a color of its own"
+},
+{
+"said": "collect the green bean lying behind the others",
+"text": "collect the green bean lying behind the others"
+},
+{
+"said": "collect the green bean lying far from the dish",
+"text": "collect the green bean lying far from the dish"
+},
+{
+"said": "collect the green bean lying in front of the others",
+"text": "collect the green bean lying in front of the others"
+},
+{
+"said": "collect the green bean lying near the dish",
+"text": "collect the green bean lying near the dish"
+},
+{
+"said": "collect the green bean lying to the left of the others",
+"text": "collect the green bean lying to the left of the others"
+},
+{
+"said": "collect the green bean lying to the right of the others",
+"text": "collect the green bean lying to the right of the others"
+},
+{
+"said": "collect the red bean lying behind the others",
+"text": "collect the red bean lying behind the others"
+},
+{
+"said": "collect the red bean lying far from the dish",
+"text": "collect the red bean lying far from the dish"
+},
+{
+"said": "collect the red bean lying in front of the others",
+"text": "collect the red bean lying in front of the others"
+},
+{
+"said": "collect the red bean lying near the dish",
+"text": "collect the red bean lying near the dish"
+},
+{
+"said": "collect the red bean lying to the left of the others",
+"text": "collect the red bean lying to the left of the others"
+},
+{
+"said": "collect the red bean lying to the right of the others",
+"text": "collect the red bean lying to the right of the others"
+},
+{
+"said": "collect the white bean lying behind the others",
+"text": "collect the white bean lying behind the others"
+},
+{
+"said": "collect the white bean lying far from the dish",
+"text": "collect the white bean lying far from the dish"
+},
+{
+"said": "collect the white bean lying in front of the others",
+"text": "collect the white bean lying in front of the others"
+},
+{
+"said": "collect the white bean lying near the dish",
+"text": "collect the white bean lying near the dish"
+},
+{
+"said": "collect the white bean lying to the left of the others",
+"text": "collect the white bean lying to the left of the others"
+},
+{
+"said": "collect the white bean lying to the right of the others",
+"text": "collect the white bean lying to the right of the others"
+},
+{
+"said": "could you hand over the green bean",
+"text": "could you hand over the green bean"
+},
+{
+"said": "could you hand over the red bean",
+"text": "could you hand over the red bean"
+},
+{
+"said": "could you hand over the white bean",
+"text": "could you hand over the white bean"
+},
+{
+"said": "fetch the bean whose color has no twin",
+"text": "fetch the bean whose color has no twin"
+},
+{
+"said": "fetch the green bean on the back end",
+"text": "fetch the green bean on the back end"
+},
+{
+"said": "fetch the green bean on the front end",
+"text": "fetch the green bean on the front end"
+},
+{
+"said": "fetch the green bean on the left end",
+"text": "fetch the green bean on the left end"
+},
+{
+"said": "fetch the green bean on the right end",
+"text": "fetch the green bean on the right end"
+},
+{
+"said": "fetch the green bean that is the longest way from the plate",
+"text": "fetch the green bean that is the longest way from the plate"
+},
+{
+"said": "fetch the green bean with the least distance to the plate",
+"text": "fetch the green bean with the least distance to the plate"
+},
+{
+"said": "fetch the red bean on the back end",
+"text": "fetch the red bean on the back end"
+},
+{
+"said": "fetch the red bean on the front end",
+"text": "fetch the red bean on the front end"
+},
+{
+"said": "fetch the red bean on the left end",
+"text": "fetch the red bean on the left end"
+},
+{
+"said": "fetch the red bean on the right end",
+"text": "fetch the red bean on the right end"
+},
+{
+"said": "fetch the red bean that is the longest way from the plate",
+"text": "fetch the red bean that is the longest way from the plate"
+},
+{
+"said": "fetch the red bean with the least distance to the plate",
+"text": "fetch the red bean with the least distance to the plate"
+},
+{
+"said": "fetch the white bean on the back end",
+"text": "fetch the white bean on the back end"
+},
+{
+"said": "fetch the white bean on the front end",
+"text": "fetch the white bean on the front end"
+},
+{
+"said": "fetch the white bean on the left end",
+"text": "fetch the white bean on the left end"
+},
+{
+"said": "fetch the white bean on the right end",
+"text": "fetch the white bean on the right end"
+},
+{
+"said": "fetch the white bean that is the longest way from the plate",
+"text": "fetch the white bean that is the longest way from the plate"
+},
+{
+"said": "fetch the white bean with the least distance to the plate",
+"text": "fetch the white bean with the least distance to the plate"
+},
+{
+"said": "find a bean that is not green",
+"text": "find a bean that is not green"
+},
+{
+"said": "find a bean that is not red",
+"text": "find a bean that is not red"
+},
+{
+"said": "find a bean that is not white",
+"text": "find a bean that is not white"
+},
+{
+"said": "find a bean whose color is not repeated",
+"text": "find a bean whose color is not repeated"
+},
+{
+"said": "find a green bean",
+"text": "find a green bean"
+},
+{
+"said": "find a red bean",
+"text": "find a red bean"
+},
+{
+"said": "find a white bean",
+"text": "find a white bean"
+},
+{
+"said": "find the green bean closest to the plate",
+"text": "find the green bean closest to the plate"
+},
+{
+"said": "find the green bean furthest back",
+"text": "find the green bean furthest back"
+},
+{
+"said": "find the green bean furthest forward",
+"text": "find the green bean furthest forward"
+},
+{
+"said": "find the green bean furthest from the plate",
+"text": "find the green bean furthest from the plate"
+},
+{
+"said": "find the leftmost green bean",
+"text": "find the leftmost green bean"
+},
+{
+"said": "find the leftmost red bean",
+"text": "find the leftmost red bean"
+},
+{
+"said": "find the leftmost white bean",
+"text": "find the leftmost white bean"
+},
+{
+"said": "find the red bean closest to the plate",
+"text": "find the red bean closest to the plate"
+},
+{
+"said": "find the red bean furthest back",
+"text": "find the red bean furthest back"
+},
+{
+"said": "find the red bean furthest forward",
+"text": "find the red bean furthest forward"
+},
+{
+"said": "find the red bean furthest from the plate",
+"text": "find the red bean furthest from the plate"
+},
+{
+"said": "find the rightmost green bean",
+"text": "find the rightmost green bean"
+},
+{
+"said": "find the rightmost red bean",
+"text": "find the rightmost red bean"
+},
+{
+"said": "find the rightmost white bean",
+"text": "find the rightmost white bean"
+},
+{
+"said": "find the white bean closest to the plate",
+"text": "find the white bean closest to the plate"
+},
+{
+"said": "find the white bean furthest back",
+"text": "find the white bean furthest back"
+},
+{
+"said": "find the white bean furthest forward",
+"text": "find the white bean furthest forward"
+},
+{
+"said": "find the white bean furthest from the plate",
+"text": "find the white bean furthest from the plate"
+},
+{
+"said": "get a bean of a color that appears just once",
+"text": "get a bean of a color that appears just once"
+},
+{
+"said": "get a bean that is not green",
+"text": "get a bean that is not green"
+},
+{
+"said": "get a bean that is not red",
+"text": "get a bean that is not red"
+},
+{
+"said": "get a bean that is not white",
+"text": "get a bean that is not white"
+},
+{
+"said": "get a bean whose color appears a single time",
+"text": "get a bean whose color appears a single time"
+},
+{
+"said": "get a green bean",
+"text": "get a green bean"
+},
+{
+"said": "get a red bean",
+"text": "get a red bean"
+},
+{
+"said": "get a white bean",
+"text": "get a white bean"
+},
+{
+"said": "get the backmost green bean",
+"text": "get the backmost green bean"
+},
+{
+"said": "get the backmost red bean",
+"text": "get the backmost red bean"
+},
+{
+"said": "get the backmost white bean",
+"text": "get the backmost white bean"
+},
+{
+"said": "get the frontmost green bean",
+"text": "get the frontmost green bean"
+},
+{
+"said": "get the frontmost red bean",
+"text": "get the frontmost red bean"
+},
+{
+"said": "get the frontmost white bean",
+"text": "get the frontmost white bean"
+},
+{
+"said": "get the green bean farthest from the dish",
+"text": "get the green bean farthest from the dish"
+},
+{
+"said": "get the green bean furthest left",
+"text": "get the green bean furthest left"
+},
+{
+"said": "get the green bean furthest right",
+"text": "get the green bean furthest right"
+},
+{
+"said": "get the green bean nearest the plate",
+"text": "get the green bean nearest the plate"
+},
+{
+"said": "get the red bean farthest from the dish",
+"text": "get the red bean farthest from the dish"
+},
+{
+"said": "get the red bean furthest left",
+"text": "get the red bean furthest left"
+},
+{
+"said": "get the red bean furthest right",
+"text": "get the red bean furthest right"
+},
+{
+"said": "get the red bean nearest the plate",
+"text": "get the red bean nearest the plate"
+},
+{
+"said": "get the white bean farthest from the dish",
+"text": "get the white bean farthest from the dish"
+},
+{
+"said": "get the white bean furthest left",
+"text": "get the white bean furthest left"
+},
+{
+"said": "get the white bean furthest right",
+"text": "get the white bean furthest right"
+},
+{
+"said": "get the white bean nearest the plate",
+"text": "get the white bean nearest the plate"
+},
+{
+"said": "go for anything except green",
+"text": "go for anything except green"
+},
+{
+"said": "go for anything except red",
+"text": "go for anything except red"
+},
+{
+"said": "go for anything except white",
+"text": "go for anything except white"
+},
+{
+"said": "go for the bean whose color is seen on no other bean",
+"text": "go for the bean whose color is seen on no other bean"
+},
+{
+"said": "go for the far left green bean",
+"text": "go for the far left green bean"
+},
+{
+"said": "go for the far left red bean",
+"text": "go for the far left red bean"
+},
+{
+"said": "go for the far left white bean",
+"text": "go for the far left white bean"
+},
+{
+"said": "go for the far right green bean",
+"text": "go for the far right green bean"
+},
+{
+"said": "go for the far right red bean",
+"text": "go for the far right red bean"
+},
+{
+"said": "go for the far right white bean",
+"text": "go for the far right white bean"
+},
+{
+"said": "go for the foremost green bean",
+"text": "go for the foremost green bean"
+},
+{
+"said": "go for the foremost red bean",
+"text": "go for the foremost red bean"
+},
+{
+"said": "go for the foremost white bean",
+"text": "go for the foremost white bean"
+},
+{
+"said": "go for the green bean",
+"text": "go for the green bean"
+},
+{
+"said": "go for the green bean with the largest gap to the plate",
+"text": "go for the green bean with the largest gap to the plate"
+},
+{
+"said": "go for the green bean with the smallest gap to the plate",
+"text": "go for the green bean with the smallest gap to the plate"
+},
+{
+"said": "go for the hindmost green bean",
+"text": "go for the hindmost green bean"
+},
+{
+"said": "go for the hindmost red bean",
+"text": "go for the hindmost red bean"
+},
+{
+"said": "go for the hindmost white bean",
+"text": "go for the hindmost white bean"
+},
+{
+"said": "go for the red bean",
+"text": "go for the red bean"
+},
+{
+"said": "go for the red bean with the largest gap to the plate",
+"text": "go for the red bean with the largest gap to the plate"
+},
+{
+"said": "go for the red bean with the smallest gap to the plate",
+"text": "go for the red bean with the smallest gap to the plate"
+},
+{
+"said": "go for the white bean",
+"text": "go for the white bean"
+},
+{
+"said": "go for the white bean with the largest gap to the plate",
+"text": "go for the white bean with the largest gap to the plate"
+},
+{
+"said": "go for the white bean with the smallest gap to the plate",
+"text": "go for the white bean with the smallest gap to the plate"
+},
+{
+"said": "grab a bean of a color represented by a single bean",
+"text": "grab a bean of a color represented by a single bean"
+},
+{
+"said": "grab a bean which is not green",
+"text": "grab a bean which is not green"
+},
+{
+"said": "grab a bean which is not red",
+"text": "grab a bean which is not red"
+},
+{
+"said": "grab a bean which is not white",
+"text": "grab a bean which is not white"
+},
+{
+"said": "grab one of the green beans",
+"text": "grab one of the green beans"
+},
+{
+"said": "grab one of the red beans",
+"text": "grab one of the red beans"
+},
+{
+"said": "grab one of the white beans",
+"text": "grab one of the white beans"
+},
+{
+"said": "grab the green bean that is farthest left",
+"text": "grab the green bean that is farthest left"
+},
+{
+"said": "grab the green bean that is farthest right",
+"text": "grab the green bean that is farthest right"
+},
+{
+"said": "grab the green bean that is furthest to the front",
+"text": "grab the green bean that is furthest to the front"
+},
+{
+"said": "grab the green bean that is furthest to the rear",
+"text": "grab the green bean that is furthest to the rear"
+},
+{
+"said": "grab the red bean that is farthest left",
+"text": "grab the red bean that is farthest left"
+},
+{
+"said": "grab the red bean that is farthest right",
+"text": "grab the red bean that is farthest right"
+},
+{
+"said": "grab the red bean that is furthest to the front",
+"text": "grab the red bean that is furthest to the front"
+},
+{
+"said": "grab the red bean that is furthest to the rear",
+"text": "grab the red bean that is furthest to the rear"
+},
+{
+"said": "grab the white bean that is farthest left",
+"text": "grab the white bean that is farthest left"
+},
+{
+"said": "grab the white bean that is farthest right",
+"text": "grab the white bean that is farthest right"
+},
+{
+"said": "grab the white bean that is furthest to the front",
+"text": "grab the white bean that is furthest to the front"
+},
+{
+"said": "grab the white bean that is furthest to the rear",
+"text": "grab the white bean that is furthest to the rear"
+},
+{
+"said": "green bean, please",
+"text": "green bean, please"
+},
+{
+"said": "grip a bean while skipping green ones",
+"text": "grip a bean while skipping green ones"
+},
+{
+"said": "grip a bean while skipping red ones",
+"text": "grip a bean while skipping red ones"
+},
+{
+"said": "grip a bean while skipping white ones",
+"text": "grip a bean while skipping white ones"
+},
+{
+"said": "grip a green bean",
+"text": "grip a green bean"
+},
+{
+"said": "grip a red bean",
+"text": "grip a red bean"
+},
+{
+"said": "grip a white bean",
+"text": "grip a white bean"
+},
+{
+"said": "grip the bean that no other bean matches in color",
+"text": "grip the bean that no other bean matches in color"
+},
+{
+"said": "grip the green bean at the greatest distance from the plate",
+"text": "grip the green bean at the greatest distance from the plate"
+},
+{
+"said": "grip the green bean at the smallest distance from the plate",
+"text": "grip the green bean at the smallest distance from the plate"
+},
+{
+"said": "grip the green bean closest to the back edge",
+"text": "grip the green bean closest to the back edge"
+},
+{
+"said": "grip the green bean closest to the front edge",
+"text": "grip the green bean closest to the front edge"
+},
+{
+"said": "grip the green bean closest to the left edge",
+"text": "grip the green bean closest to the left edge"
+},
+{
+"said": "grip the green bean closest to the right edge",
+"text": "grip the green bean closest to the right edge"
+},
+{
+"said": "grip the red bean at the greatest distance from the plate",
+"text": "grip the red bean at the greatest distance from the plate"
+},
+{
+"said": "grip the red bean at the smallest distance from the plate",
+"text": "grip the red bean at the smallest distance from the plate"
+},
+{
+"said": "grip the red bean closest to the back edge",
+"text": "grip the red bean closest to the back edge"
+},
+{
+"said": "grip the red bean closest to the front edge",
+"text": "grip the red bean closest to the front edge"
+},
+{
+"said": "grip the red bean closest to the left edge",
+"text": "grip the red bean closest to the left edge"
+},
+{
+"said": "grip the red bean closest to the right edge",
+"text": "grip the red bean closest to the right edge"
+},
+{
+"said": "grip the white bean at the greatest distance from the plate",
+"text": "grip the white bean at the greatest distance from the plate"
+},
+{
+"said": "grip the white bean at the smallest distance from the plate",
+"text": "grip the white bean at the smallest distance from the plate"
+},
+{
+"said": "grip the white bean closest to the back edge",
+"text": "grip the white bean closest to the back edge"
+},
+{
+"said": "grip the white bean closest to the front edge",
+"text": "grip the white bean closest to the front edge"
+},
+{
+"said": "grip the white bean closest to the left edge",
+"text": "grip the white bean closest to the left edge"
+},
+{
+"said": "grip the white bean closest to the right edge",
+"text": "grip the white bean closest to the right edge"
+},
+{
+"said": "hand over something other than the green beans",
+"text": "hand over something other than the green beans"
+},
+{
+"said": "hand over something other than the red beans",
+"text": "hand over something other than the red beans"
+},
+{
+"said": "hand over something other than the white beans",
+"text": "hand over something other than the white beans"
+},
+{
+"said": "hand over the bean that shares its color with no other",
+"text": "hand over the bean that shares its color with no other"
+},
+{
+"said": "hand over the green bean on the back edge",
+"text": "hand over the green bean on the back edge"
+},
+{
+"said": "hand over the green bean on the front edge",
+"text": "hand over the green bean on the front edge"
+},
+{
+"said": "hand over the green bean on the left edge",
+"text": "hand over the green bean on the left edge"
+},
+{
+"said": "hand over the green bean on the right edge",
+"text": "hand over the green bean on the right edge"
+},
+{
+"said": "hand over the green bean right next to the dish",
+"text": "hand over the green bean right next to the dish"
+},
+{
+"said": "hand over the green bean that is most remote from the dish",
+"text": "hand over the green bean that is most remote from the dish"
+},
+{
+"said": "hand over the red bean on the back edge",
+"text": "hand over the red bean on the back edge"
+},
+{
+"said": "hand over the red bean on the front edge",
+"text": "hand over the red bean on the front edge"
+},
+{
+"said": "hand over the red bean on the left edge",
+"text": "hand over the red bean on the left edge"
+},
+{
+"said": "hand over the red bean on the right edge",
+"text": "hand over the red bean on the right edge"
+},
+{
+"said": "hand over the red bean right next to the dish",
+"text": "hand over the red bean right next to the dish"
+},
+{
+"said": "hand over the red bean that is most remote from the dish",
+"text": "hand over the red bean that is most remote from the dish"
+},
+{
+"said": "hand over the white bean on the back edge",
+"text": "hand over the white bean on the back edge"
+},
+{
+"said": "hand over the white bean on the front edge",
+"text": "hand over the white bean on the front edge"
+},
+{
+"said": "hand over the white bean on the left edge",
+"text": "hand over the white bean on the left edge"
+},
+{
+"said": "hand over the white bean on the right edge",
+"text": "hand over the white bean on the right edge"
+},
+{
+"said": "hand over the white bean right next to the dish",
+"text": "hand over the white bean right next to the dish"
+},
+{
+"said": "hand over the white bean that is most remote from the dish",
+"text": "hand over the white bean that is most remote from the dish"
+},
+{
+"said": "i do not want a green bean, take another one",
+"text": "i do not want a green bean, take another one"
+},
+{
+"said": "i do not want a red bean, take another one",
+"text": "i do not want a red bean, take another one"
+},
+{
+"said": "i do not want a white bean, take another one",
+"text": "i do not want a white bean, take another one"
+},
+{
+"said": "i want a green bean",
+"text": "i want a green bean"
+},
+{
+"said": "i want a red bean",
+"text": "i want a red bean"
+},
+{
+"said": "i want a white bean",
+"text": "i want a white bean"
+},
+{
+"said": "i want the bean without a same-colored partner",
+"text": "i want the bean without a same-colored partner"
+},
+{
+"said": "i want the green bean which is closest to the plate",
+"text": "i want the green bean which is closest to the plate"
+},
+{
+"said": "i want the green bean which is farthest from the plate",
+"text": "i want the green bean which is farthest from the plate"
+},
+{
+"said": "i want the green bean which is most to the back",
+"text": "i want the green bean which is most to the back"
+},
+{
+"said": "i want the green bean which is most to the front",
+"text": "i want the green bean which is most to the front"
+},
+{
+"said": "i want the green bean which is most to the left",
+"text": "i want the green bean which is most to the left"
+},
+{
+"said": "i want the green bean which is most to the right",
+"text": "i want the green bean which is most to the right"
+},
+{
+"said": "i want the red bean which is closest to the plate",
+"text": "i want the red bean which is closest to the plate"
+},
+{
+"said": "i want the red bean which is farthest from the plate",
+"text": "i want the red bean which is farthest from the plate"
+},
+{
+"said": "i want the red bean which is most to the back",
+"text": "i want the red bean which is most to the back"
+},
+{
+"said": "i want the red bean which is most to the front",
+"text": "i want the red bean which is most to the front"
+},
+{
+"said": "i want the red bean which is most to the left",
+"text": "i want the red bean which is most to the left"
+},
+{
+"said": "i want the red bean which is most to the right",
+"text": "i want the red bean which is most to the right"
+},
+{
+"said": "i want the white bean which is closest to the plate",
+"text": "i want the white bean which is closest to the plate"
+},
+{
+"said": "i want the white bean which is farthest from the plate",
+"text": "i want the white bean which is farthest from the plate"
+},
+{
+"said": "i want the white bean which is most to the back",
+"text": "i want the white bean which is most to the back"
+},
+{
+"said": "i want the white bean which is most to the front",
+"text": "i want the white bean which is most to the front"
+},
+{
+"said": "i want the white bean which is most to the left",
+"text": "i want the white bean which is most to the left"
+},
+{
+"said": "i want the white bean which is most to the right",
+"text": "i want the white bean which is most to the right"
+},
+{
+"said": "i would like the green bean",
+"text": "i would like the green bean"
+},
+{
+"said": "i would like the red bean",
+"text": "i would like the red bean"
+},
+{
+"said": "i would like the white bean",
+"text": "i would like the white bean"
+},
+{
+"said": "let us have one that is anything but seaweed-colored",
+"text": "let us have one that is anything but green"
+},
+{
+"said": "let us have one that is anything but toothpaste-colored",
+"text": "let us have one that is anything but white"
+},
+{
+"said": "let us have one that is anything but valentine-colored",
+"text": "let us have one that is anything but red"
+},
+{
+"said": "let us have the bean with no color mate",
+"text": "let us have the bean with no color mate"
+},
+{
+"said": "let us have the seaweed-colored bean",
+"text": "let us have the green bean"
+},
+{
+"said": "let us have the seaweed-colored bean farthest from the dish",
+"text": "let us have the green bean farthest from the dish"
+},
+{
+"said": "let us have the seaweed-colored bean furthest in front",
+"text": "let us have the green bean furthest in front"
+},
+{
+"said": "let us have the seaweed-colored bean furthest in the rear",
+"text": "let us have the green bean furthest in the rear"
+},
+{
+"said": "let us have the seaweed-colored bean furthest on the left",
+"text": "let us have the green bean furthest on the left"
+},
+{
+"said": "let us have the seaweed-colored bean furthest on the right",
+"text": "let us have the green bean furthest on the right"
+},
+{
+"said": "let us have the seaweed-colored bean nearest to the dish",
+"text": "let us have the green bean nearest to the dish"
+},
+{
+"said": "let us have the toothpaste-colored bean",
+"text": "let us have the white bean"
+},
+{
+"said": "let us have the toothpaste-colored bean farthest from the dish",
+"text": "let us have the white bean farthest from the dish"
+},
+{
+"said": "let us have the toothpaste-colored bean furthest in front",
+"text": "let us have the white bean furthest in front"
+},
+{
+"said": "let us have the toothpaste-colored bean furthest in the rear",
+"text": "let us have the white bean furthest in the rear"
+},
+{
+"said": "let us have the toothpaste-colored bean furthest on the left",
+"text": "let us have the white bean furthest on the left"
+},
+{
+"said": "let us have the toothpaste-colored bean furthest on the right",
+"text": "let us have the white bean furthest on the right"
+},
+{
+"said": "let us have the toothpaste-colored bean nearest to the dish",
+"text": "let us have the white bean nearest to the dish"
+},
+{
+"said": "let us have the valentine-colored bean",
+"text": "let us have the red bean"
+},
+{
+"said": "let us have the valentine-colored bean farthest from the dish",
+"text": "let us have the red bean farthest from the dish"
+},
+{
+"said": "let us have the valentine-colored bean furthest in front",
+"text": "let us have the red bean furthest in front"
+},
+{
+"said": "let us have the valentine-colored bean furthest in the rear",
+"text": "let us have the red bean furthest in the rear"
+},
+{
+"said": "let us have the valentine-colored bean furthest on the left",
+"text": "let us have the red bean furthest on the left"
+},
+{
+"said": "let us have the valentine-colored bean furthest on the right",
+"text": "let us have the red bean furthest on the right"
+},
+{
+"said": "let us have the valentine-colored bean nearest to the dish",
+"text": "let us have the red bean nearest to the dish"
+},
+{
+"said": "lift a bean that is the only one of its color",
+"text": "lift a bean that is the only one of its color"
+},
+{
+"said": "lift a green bean",
+"text": "lift a green bean"
+},
+{
+"said": "lift a red bean",
+"text": "lift a red bean"
+},
+{
+"said": "lift a white bean",
+"text": "lift a white bean"
+},
+{
+"said": "lift any bean other than a green one",
+"text": "lift any bean other than a green one"
+},
+{
+"said": "lift any bean other than a red one",
+"text": "lift any bean other than a red one"
+},
+{
+"said": "lift any bean other than a white one",
+"text": "lift any bean other than a white one"
+},
+{
+"said": "lift the green bean at the back of the group",
+"text": "lift the green bean at the back of the group"
+},
+{
+"said": "lift the green bean at the front of the group",
+"text": "lift the green bean at the front of the group"
+},
+{
+"said": "lift the green bean closest to the dish",
+"text": "lift the green bean closest to the dish"
+},
+{
+"said": "lift the green bean most distant from the plate",
+"text": "lift the green bean most distant from the plate"
+},
+{
+"said": "lift the green bean on the extreme left",
+"text": "lift the green bean on the extreme left"
+},
+{
+"said": "lift the green bean on the extreme right",
+"text": "lift the green bean on the extreme right"
+},
+{
+"said": "lift the red bean at the back of the group",
+"text": "lift the red bean at the back of the group"
+},
+{
+"said": "lift the red bean at the front of the group",
+"text": "lift the red bean at the front of the group"
+},
+{
+"said": "lift the red bean closest to the dish",
+"text": "lift the red bean closest to the dish"
+},
+{
+"said": "lift the red bean most distant from the plate",
+"text": "lift the red bean most distant from the plate"
+},
+{
+"said": "lift the red bean on the extreme left",
+"text": "lift the red bean on the extreme left"
+},
+{
+"said": "lift the red bean on the extreme right",
+"text": "lift the red bean on the extreme right"
+},
+{
+"said": "lift the white bean at the back of the group",
+"text": "lift the white bean at the back of the group"
+},
+{
+"said": "lift the white bean at the front of the group",
+"text": "lift the white bean at the front of the group"
+},
+{
+"said": "lift the white bean closest to the dish",
+"text": "lift the white bean closest to the dish"
+},
+{
+"said": "lift the white bean most distant from the plate",
+"text": "lift the white bean most distant from the plate"
+},
+{
+"said": "lift the white bean on the extreme left",
+"text": "lift the white bean on the extreme left"
+},
+{
+"said": "lift the white bean on the extreme right",
+"text": "lift the white bean on the extreme right"
+},
+{
+"said": "locate a green bean",
+"text": "locate a green bean"
+},
+{
+"said": "locate a red bean",
+"text": "locate a red bean"
+},
+{
+"said": "locate a white bean",
+"text": "locate a white bean"
+},
+{
+"said": "locate any bean except a green one",
+"text": "locate any bean except a green one"
+},
+{
+"said": "locate any bean except a red one",
+"text": "locate any bean except a red one"
+},
+{
+"said": "locate any bean except a white one",
+"text": "locate any bean except a white one"
+},
+{
+"said": "locate the green bean closest to the back",
+"text": "locate the green bean closest to the back"
+},
+{
+"said": "locate the green bean closest to the front",
+"text": "locate the green bean closest to the front"
+},
+{
+"said": "locate the green bean farthest from the plate",
+"text": "locate the green bean farthest from the plate"
+},
+{
+"said": "locate the green bean furthest to the left",
+"text": "locate the green bean furthest to the left"
+},
+{
+"said": "locate the green bean furthest to the right",
+"text": "locate the green bean furthest to the right"
+},
+{
+"said": "locate the green bean nearest the plate",
+"text": "locate the green bean nearest the plate"
+},
+{
+"said": "locate the only bean of its color",
+"text": "locate the only bean of its color"
+},
+{
+"said": "locate the red bean closest to the back",
+"text": "locate the red bean closest to the back"
+},
+{
+"said": "locate the red bean closest to the front",
+"text": "locate the red bean closest to the front"
+},
+{
+"said": "locate the red bean farthest from the plate",
+"text": "locate the red bean farthest from the plate"
+},
+{
+"said": "locate the red bean furthest to the left",
+"text": "locate the red bean furthest to the left"
+},
+{
+"said": "locate the red bean furthest to the right",
+"text": "locate the red bean furthest to the right"
+},
+{
+"said": "locate the red bean nearest the plate",
+"text": "locate the red bean nearest the plate"
+},
+{
+"said": "locate the white bean closest to the back",
+"text": "locate the white bean closest to the back"
+},
+{
+"said": "locate the white bean closest to the front",
+"text": "locate the white bean closest to the front"
+},
+{
+"said": "locate the white bean farthest from the plate",
+"text": "locate the white bean farthest from the plate"
+},
+{
+"said": "locate the white bean furthest to the left",
+"text": "locate the white bean furthest to the left"
+},
+{
+"said": "locate the white bean furthest to the right",
+"text": "locate the white bean furthest to the right"
+},
+{
+"said": "locate the white bean nearest the plate",
+"text": "locate the white bean nearest the plate"
+},
+{
+"said": "move a bean whose color is unique",
+"text": "move a bean whose color is unique"
+},
+{
+"said": "move a green bean",
+"text": "move a green bean"
+},
+{
+"said": "move a red bean",
+"text": "move a red bean"
+},
+{
+"said": "move a white bean",
+"text": "move a white bean"
+},
+{
+"said": "move any bean except a green bean",
+"text": "move any bean except a green bean"
+},
+{
+"said": "move any bean except a red bean",
+"text": "move any bean except a red bean"
+},
+{
+"said": "move any bean except a white bean",
+"text": "move any bean except a white bean"
+},
+{
+"said": "move one of the beans that are not green to the plate",
+"text": "move one of the beans that are not green to the plate"
+},
+{
+"said": "move one of the beans that are not red to the plate",
+"text": "move one of the beans that are not red to the plate"
+},
+{
+"said": "move one of the beans that are not white to the plate",
+"text": "move one of the beans that are not white to the plate"
+},
+{
+"said": "move one of the green beans to the plate",
+"text": "move one of the green beans to the plate"
+},
+{
+"said": "move one of the red beans to the plate",
+"text": "move one of the red beans to the plate"
+},
+{
+"said": "move one of the white beans to the plate",
+"text": "move one of the white beans to the plate"
+},
+{
+"said": "move the bean with a color nobody else has to the plate",
+"text": "move the bean with a color nobody else has to the plate"
+},
+{
+"said": "move the green bean at the very back",
+"text": "move the green bean at the very back"
+},
+{
+"said": "move the green bean at the very front",
+"text": "move the green bean at the very front"
+},
+{
+"said": "move the green bean furthest back to the plate",
+"text": "move the green bean furthest back to the plate"
+},
+{
+"said": "move the green bean furthest forward to the plate",
+"text": "move the green bean furthest forward to the plate"
+},
+{
+"said": "move the green bean furthest left to the plate",
+"text": "move the green bean furthest left to the plate"
+},
+{
+"said": "move the green bean furthest right to the plate",
+"text": "move the green bean furthest right to the plate"
+},
+{
+"said": "move the green bean furthest to the left",
+"text": "move the green bean furthest to the left"
+},
+{
+"said": "move the green bean furthest to the right",
+"text": "move the green bean furthest to the right"
+},
+{
+"said": "move the green bean that has the least way to go to the plate",
+"text": "move the green bean that has the least way to go to the plate"
+},
+{
+"said": "move the green bean that has the most way to go to the plate",
+"text": "move the green bean that has the most way to go to the plate"
+},
+{
+"said": "move the green one closest to the plate",
+"text": "move the green one closest to the plate"
+},
+{
+"said": "move the green one farthest from the plate",
+"text": "move the green one farthest from the plate"
+},
+{
+"said": "move the red bean at the very back",
+"text": "move the red bean at the very back"
+},
+{
+"said": "move the red bean at the very front",
+"text": "move the red bean at the very front"
+},
+{
+"said": "move the red bean furthest back to the plate",
+"text": "move the red bean furthest back to the plate"
+},
+{
+"said": "move the red bean furthest forward to the plate",
+"text": "move the red bean furthest forward to the plate"
+},
+{
+"said": "move the red bean furthest left to the plate",
+"text": "move the red bean furthest left to the plate"
+},
+{
+"said": "move the red bean furthest right to the plate",
+"text": "move the red bean furthest right to the plate"
+},
+{
+"said": "move the red bean furthest to the left",
+"text": "move the red bean furthest to the left"
+},
+{
+"said": "move the red bean furthest to the right",
+"text": "move the red bean furthest to the right"
+},
+{
+"said": "move the red bean that has the least way to go to the plate",
+"text": "move the red bean that has the least way to go to the plate"
+},
+{
+"said": "move the red bean that has the most way to go to the plate",
+"text": "move the red bean that has the most way to go to the plate"
+},
+{
+"said": "move the red one closest to the plate",
+"text": "move the red one closest to the plate"
+},
+{
+"said": "move the red one farthest from the plate",
+"text": "move the red one farthest from the plate"
+},
+{
+"said": "move the white bean at the very back",
+"text": "move the white bean at the very back"
+},
+{
+"said": "move the white bean at the very front",
+"text": "move the white bean at the very front"
+},
+{
+"said": "move the white bean furthest back to the plate",
+"text": "move the white bean furthest back to the plate"
+},
+{
+"said": "move the white bean furthest forward to the plate",
+"text": "move the white bean furthest forward to the plate"
+},
+{
+"said": "move the white bean furthest left to the plate",
+"text": "move the white bean furthest left to the plate"
+},
+{
+"said": "move the white bean furthest right to the plate",
+"text": "move the white bean furthest right to the plate"
+},
+{
+"said": "move the white bean furthest to the left",
+"text": "move the white bean furthest to the left"
+},
+{
+"said": "move the white bean furthest to the right",
+"text": "move the white bean furthest to the right"
+},
+{
+"said": "move the white bean that has the least way to go to the plate",
+"text": "move the white bean that has the least way to go to the plate"
+},
+{
+"said": "move the white bean that has the most way to go to the plate",
+"text": "move the white bean that has the most way to go to the plate"
+},
+{
+"said": "move the white one closest to the plate",
+"text": "move the white one closest to the plate"
+},
+{
+"said": "move the white one farthest from the plate",
+"text": "move the white one farthest from the plate"
+},
+{
+"said": "my choice is everything but green, pick one",
+"text": "my choice is everything but green, pick one"
+},
+{
+"said": "my choice is everything but red, pick one",
+"text": "my choice is everything but red, pick one"
+},
+{
+"said": "my choice is everything but white, pick one",
+"text": "my choice is everything but white, pick one"
+},
+{
+"said": "my choice is the bean that stands alone by color",
+"text": "my choice is the bean that stands alone by color"
+},
+{
+"said": "my choice is the green bean",
+"text": "my choice is the green bean"
+},
+{
+"said": "my choice is the green bean sitting closest to the back",
+"text": "my choice is the green bean sitting closest to the back"
+},
+{
+"said": "my choice is the green bean sitting closest to the front",
+"text": "my choice is the green bean sitting closest to the front"
+},
+{
+"said": "my choice is the green bean sitting leftmost",
+"text": "my choice is the green bean sitting leftmost"
+},
+{
+"said": "my choice is the green bean sitting rightmost",
+"text": "my choice is the green bean sitting rightmost"
+},
+{
+"said": "my choice is the green bean with the longest trip to the plate",
+"text": "my choice is the green bean with the longest trip to the plate"
+},
+{
+"said": "my choice is the green bean with the shortest trip to the plate",
+"text": "my choice is the green bean with the shortest trip to the plate"
+},
+{
+"said": "my choice is the red bean",
+"text": "my choice is the red bean"
+},
+{
+"said": "my choice is the red bean sitting closest to the back",
+"text": "my choice is the red bean sitting closest to the back"
+},
+{
+"said": "my choice is the red bean sitting closest to the front",
+"text": "my choice is the red bean sitting closest to the front"
+},
+{
+"said": "my choice is the red bean sitting leftmost",
+"text": "my choice is the red bean sitting leftmost"
+},
+{
+"said": "my choice is the red bean sitting rightmost",
+"text": "my choice is the red bean sitting rightmost"
+},
+{
+"said": "my choice is the red bean with the longest trip to the plate",
+"text": "my choice is the red bean with the longest trip to the plate"
+},
+{
+"said": "my choice is the red bean with the shortest trip to the plate",
+"text": "my choice is the red bean with the shortest trip to the plate"
+},
+{
+"said": "my choice is the white bean",
+"text": "my choice is the white bean"
+},
+{
+"said": "my choice is the white bean sitting closest to the back",
+"text": "my choice is the white bean sitting closest to the back"
+},
+{
+"said": "my choice is the white bean sitting closest to the front",
+"text": "my choice is the white bean sitting closest to the front"
+},
+{
+"said": "my choice is the white bean sitting leftmost",
+"text": "my choice is the white bean sitting leftmost"
+},
+{
+"said": "my choice is the white bean sitting rightmost",
+"text": "my choice is the white bean sitting rightmost"
+},
+{
+"said": "my choice is the white bean with the longest trip to the plate",
+"text": "my choice is the white bean with the longest trip to the plate"
+},
+{
+"said": "my choice is the white bean with the shortest trip to the plate",
+"text": "my choice is the white bean with the shortest trip to the plate"
+},
+{
+"said": "no green beans, please",
+"text": "no green beans, please"
+},
+{
+"said": "no red beans, please",
+"text": "no red beans, please"
+},
+{
+"said": "no white beans, please",
+"text": "no white beans, please"
+},
+{
+"said": "of the green beans choose the one closest to the plate",
+"text": "of the green beans choose the one closest to the plate"
+},
+{
+"said": "of the green beans choose the one nearest the front",
+"text": "of the green beans choose the one nearest the front"
+},
+{
+"said": "of the green beans choose the one nearest the rear",
+"text": "of the green beans choose the one nearest the rear"
+},
+{
+"said": "of the green beans choose the one on the far right",
+"text": "of the green beans choose the one on the far right"
+},
+{
+"said": "of the green beans, grab the one farthest from the dish",
+"text": "of the green beans, grab the one farthest from the dish"
+},
+{
+"said": "of the green beans, grab the one nearest the dish",
+"text": "of the green beans, grab the one nearest the dish"
+},
+{
+"said": "of the red beans choose the one closest to the plate",
+"text": "of the red beans choose the one closest to the plate"
+},
+{
+"said": "of the red beans choose the one farthest from the plate",
+"text": "of the red beans choose the one farthest from the plate"
+},
+{
+"said": "of the red beans choose the one nearest the front",
+"text": "of the red beans choose the one nearest the front"
+},
+{
+"said": "of the red beans choose the one on the far left",
+"text": "of the red beans choose the one on the far left"
+},
+{
+"said": "of the red beans, grab the one farthest from the dish",
+"text": "of the red beans, grab the one farthest from the dish"
+},
+{
+"said": "of the red beans, grab the one nearest the dish",
+"text": "of the red beans, grab the one nearest the dish"
+},
+{
+"said": "of the white beans choose the one farthest from the plate",
+"text": "of the white beans choose the one farthest from the plate"
+},
+{
+"said": "of the white beans choose the one nearest the front",
+"text": "of the white beans choose the one nearest the front"
+},
+{
+"said": "of the white beans choose the one on the far left",
+"text": "of the white beans choose the one on the far left"
+},
+{
+"said": "of the white beans choose the one on the far right",
+"text": "of the white beans choose the one on the far right"
+},
+{
+"said": "of the white beans, grab the one farthest from the dish",
+"text": "of the white beans, grab the one farthest from the dish"
+},
+{
+"said": "of the white beans, grab the one nearest the dish",
+"text": "of the white beans, grab the one nearest the dish"
+},
+{
+"said": "pass me a bean, just not a green one",
+"text": "pass me a bean, just not a green one"
+},
+{
+"said": "pass me a bean, just not a red one",
+"text": "pass me a bean, just not a red one"
+},
+{
+"said": "pass me a bean, just not a white one",
+"text": "pass me a bean, just not a white one"
+},
+{
+"said": "pass me the bean that is alone in its color",
+"text": "pass me the bean that is alone in its color"
+},
+{
+"said": "pass me the green bean",
+"text": "pass me the green bean"
+},
+{
+"said": "pass me the green bean at the back",
+"text": "pass me the green bean at the back"
+},
+{
+"said": "pass me the green bean at the front",
+"text": "pass me the green bean at the front"
+},
+{
+"said": "pass me the green bean at the left",
+"text": "pass me the green bean at the left"
+},
+{
+"said": "pass me the green bean at the right",
+"text": "pass me the green bean at the right"
+},
+{
+"said": "pass me the green bean by the plate",
+"text": "pass me the green bean by the plate"
+},
+{
+"said": "pass me the green bean far away from the plate",
+"text": "pass me the green bean far away from the plate"
+},
+{
+"said": "pass me the red bean",
+"text": "pass me the red bean"
+},
+{
+"said": "pass me the red bean at the back",
+"text": "pass me the red bean at the back"
+},
+{
+"said": "pass me the red bean at the front",
+"text": "pass me the red bean at the front"
+},
+{
+"said": "pass me the red bean at the left",
+"text": "pass me the red bean at the left"
+},
+{
+"said": "pass me the red bean at the right",
+"text": "pass me the red bean at the right"
+},
+{
+"said": "pass me the red bean by the plate",
+"text": "pass me the red bean by the plate"
+},
+{
+"said": "pass me the red bean far away from the plate",
+"text": "pass me the red bean far away from the plate"
+},
+{
+"said": "pass me the white bean",
+"text": "pass me the white bean"
+},
+{
+"said": "pass me the white bean at the back",
+"text": "pass me the white bean at the back"
+},
+{
+"said": "pass me the white bean at the front",
+"text": "pass me the white bean at the front"
+},
+{
+"said": "pass me the white bean at the left",
+"text": "pass me the white bean at the left"
+},
+{
+"said": "pass me the white bean at the right",
+"text": "pass me the white bean at the right"
+},
+{
+"said": "pass me the white bean by the plate",
+"text": "pass me the white bean by the plate"
+},
+{
+"said": "pass me the white bean far away from the plate",
+"text": "pass me the white bean far away from the plate"
+},
+{
+"said": "pick a bean whose color appears only once",
+"text": "pick a bean whose color appears only once"
+},
+{
+"said": "pick a green bean",
+"text": "pick a green bean"
+},
+{
+"said": "pick a red bean",
+"text": "pick a red bean"
+},
+{
+"said": "pick a white bean",
+"text": "pick a white bean"
+},
+{
+"said": "pick one that is not green",
+"text": "pick one that is not green"
+},
+{
+"said": "pick one that is not red",
+"text": "pick one that is not red"
+},
+{
+"said": "pick one that is not white",
+"text": "pick one that is not white"
+},
+{
+"said": "pick the single bean of its color",
+"text": "pick the single bean of its color"
+},
+{
+"said": "pick up a bean that is not green",
+"text": "pick up a bean that is not green"
+},
+{
+"said": "pick up a bean that is not red",
+"text": "pick up a bean that is not red"
+},
+{
+"said": "pick up a bean that is not white",
+"text": "pick up a bean that is not white"
+},
+{
+"said": "pick up a bean whose color occurs only once",
+"text": "pick up a bean whose color occurs only once"
+},
+{
+"said": "pick up the frontmost green bean",
+"text": "pick up the frontmost green bean"
+},
+{
+"said": "pick up the frontmost red bean",
+"text": "pick up the frontmost red bean"
+},
+{
+"said": "pick up the frontmost white bean",
+"text": "pick up the frontmost white bean"
+},
+{
+"said": "pick up the green bean and put it on the plate",
+"text": "pick up the green bean and put it on the plate"
+},
+{
+"said": "pick up the green bean closest to the plate",
+"text": "pick up the green bean closest to the plate"
+},
+{
+"said": "pick up the green bean farthest from the plate",
+"text": "pick up the green bean farthest from the plate"
+},
+{
+"said": "pick up the leftmost green bean",
+"text": "pick up the leftmost green bean"
+},
+{
+"said": "pick up the leftmost red bean",
+"text": "pick up the leftmost red bean"
+},
+{
+"said": "pick up the leftmost white bean",
+"text": "pick up the leftmost white bean"
+},
+{
+"said": "pick up the rearmost green bean",
+"text": "pick up the rearmost green bean"
+},
+{
+"said": "pick up the rearmost red bean",
+"text": "pick up the rearmost red bean"
+},
+{
+"said": "pick up the rearmost white bean",
+"text": "pick up the rearmost white bean"
+},
+{
+"said": "pick up the red bean and put it on the plate",
+"text": "pick up the red bean and put it on the plate"
+},
+{
+"said": "pick up the red bean closest to the plate",
+"text": "pick up the red bean closest to the plate"
+},
+{
+"said": "pick up the red bean farthest from the plate",
+"text": "pick up the red bean farthest from the plate"
+},
+{
+"said": "pick up the rightmost green bean",
+"text": "pick up the rightmost green bean"
+},
+{
+"said": "pick up the rightmost red bean",
+"text": "pick up the rightmost red bean"
+},
+{
+"said": "pick up the rightmost white bean",
+"text": "pick up the rightmost white bean"
+},
+{
+"said": "pick up the white bean and put it on the plate",
+"text": "pick up the white bean and put it on the plate"
+},
+{
+"said": "pick up the white bean closest to the plate",
+"text": "pick up the white bean closest to the plate"
+},
+{
+"said": "pick up the white bean farthest from the plate",
+"text": "pick up the white bean farthest from the plate"
+},
+{
+"said": "please choose a bean of a color found only once",
+"text": "please choose a bean of a color found only once"
+},
+{
+"said": "please choose a green bean",
+"text": "please choose a green bean"
+},
+{
+"said": "please choose a red bean",
+"text": "please choose a red bean"
+},
+{
+"said": "please choose a white bean",
+"text": "please choose a white bean"
+},
+{
+"said": "please choose any bean other than a green one",
+"text": "please choose any bean other than a green one"
+},
+{
+"said": "please choose any bean other than a red one",
+"text": "please choose any bean other than a red one"
+},
+{
+"said": "please choose any bean other than a white one",
+"text": "please choose any bean other than a white one"
+},
+{
+"said": "please choose the frontmost green bean",
+"text": "please choose the frontmost green bean"
+},
+{
+"said": "please choose the frontmost red bean",
+"text": "please choose the frontmost red bean"
+},
+{
+"said": "please choose the frontmost white bean",
+"text": "please choose the frontmost white bean"
+},
+{
+"said": "please choose the green bean furthest from the dish",
+"text": "please choose the green bean furthest from the dish"
+},
+{
+"said": "please choose the green bean nearest the dish",
+"text": "please choose the green bean nearest the dish"
+},
+{
+"said": "please choose the green bean on the far left",
+"text": "please choose the green bean on the far left"
+},
+{
+"said": "please choose the green bean on the far right",
+"text": "please choose the green bean on the far right"
+},
+{
+"said": "please choose the rearmost green bean",
+"text": "please choose the rearmost green bean"
+},
+{
+"said": "please choose the rearmost red bean",
+"text": "please choose the rearmost red bean"
+},
+{
+"said": "please choose the rearmost white bean",
+"text": "please choose the rearmost white bean"
+},
+{
+"said": "please choose the red bean furthest from the dish",
+"text": "please choose the red bean furthest from the dish"
+},
+{
+"said": "please choose the red bean nearest the dish",
+"text": "please choose the red bean nearest the dish"
+},
+{
+"said": "please choose the red bean on the far left",
+"text": "please choose the red bean on the far left"
+},
+{
+"said": "please choose the red bean on the far right",
+"text": "please choose the red bean on the far right"
+},
+{
+"said": "please choose the white bean furthest from the dish",
+"text": "please choose the white bean furthest from the dish"
+},
+{
+"said": "please choose the white bean nearest the dish",
+"text": "please choose the white bean nearest the dish"
+},
+{
+"said": "please choose the white bean on the far left",
+"text": "please choose the white bean on the far left"
+},
+{
+"said": "please choose the white bean on the far right",
+"text": "please choose the white bean on the far right"
+},
+{
+"said": "please lift a bean with a color seen only once",
+"text": "please lift a bean with a color seen only once"
+},
+{
+"said": "please lift a green bean",
+"text": "please lift a green bean"
+},
+{
+"said": "please lift a red bean",
+"text": "please lift a red bean"
+},
+{
+"said": "please lift a white bean",
+"text": "please lift a white bean"
+},
+{
+"said": "please lift one that is not green",
+"text": "please lift one that is not green"
+},
+{
+"said": "please lift one that is not red",
+"text": "please lift one that is not red"
+},
+{
+"said": "please lift one that is not white",
+"text": "please lift one that is not white"
+},
+{
+"said": "please lift the green bean closest to the back",
+"text": "please lift the green bean closest to the back"
+},
+{
+"said": "please lift the green bean closest to the dish",
+"text": "please lift the green bean closest to the dish"
+},
+{
+"said": "please lift the green bean closest to the front",
+"text": "please lift the green bean closest to the front"
+},
+{
+"said": "please lift the green bean furthest away from the dish",
+"text": "please lift the green bean furthest away from the dish"
+},
+{
+"said": "please lift the green bean on the extreme left",
+"text": "please lift the green bean on the extreme left"
+},
+{
+"said": "please lift the green bean on the extreme right",
+"text": "please lift the green bean on the extreme right"
+},
+{
+"said": "please lift the red bean closest to the back",
+"text": "please lift the red bean closest to the back"
+},
+{
+"said": "please lift the red bean closest to the dish",
+"text": "please lift the red bean closest to the dish"
+},
+{
+"said": "please lift the red bean closest to the front",
+"text": "please lift the red bean closest to the front"
+},
+{
+"said": "please lift the red bean furthest away from the dish",
+"text": "please lift the red bean furthest away from the dish"
+},
+{
+"said": "please lift the red bean on the extreme left",
+"text": "please lift the red bean on the extreme left"
+},
+{
+"said": "please lift the red bean on the extreme right",
+"text": "please lift the red bean on the extreme right"
+},
+{
+"said": "please lift the white bean closest to the back",
+"text": "please lift the white bean closest to the back"
+},
+{
+"said": "please lift the white bean closest to the dish",
+"text": "please lift the white bean closest to the dish"
+},
+{
+"said": "please lift the white bean closest to the front",
+"text": "please lift the white bean closest to the front"
+},
+{
+"said": "please lift the white bean furthest away from the dish",
+"text": "please lift the white bean furthest away from the dish"
+},
+{
+"said": "please lift the white bean on the extreme left",
+"text": "please lift the white bean on the extreme left"
+},
+{
+"said": "please lift the white bean on the extreme right",
+"text": "please lift the white bean on the extreme right"
+},
+{
+"said": "put a bean on the plate but avoid green",
+"text": "put a bean on the plate but avoid green"
+},
+{
+"said": "put a bean on the plate but avoid red",
+"text": "put a bean on the plate but avoid red"
+},
+{
+"said": "put a bean on the plate but avoid white",
+"text": "put a bean on the plate but avoid white"
+},
+{
+"said": "put a green bean on the plate",
+"text": "put a green bean on the plate"
+},
+{
+"said": "put a red bean on the plate",
+"text": "put a red bean on the plate"
+},
+{
+"said": "put a white bean on the plate",
+"text": "put a white bean on the plate"
+},
+{
+"said": "put the bean with a one of a kind color on the plate",
+"text": "put the bean with a one of a kind color on the plate"
+},
+{
+"said": "put the green bean in front on the plate",
+"text": "put the green bean in front on the plate"
+},
+{
+"said": "put the green bean in the rear on the plate",
+"text": "put the green bean in the rear on the plate"
+},
+{
+"said": "put the green bean that is farthest from the plate on it",
+"text": "put the green bean that is farthest from the plate on it"
+},
+{
+"said": "put the green bean that is nearest to the plate on it",
+"text": "put the green bean that is nearest to the plate on it"
+},
+{
+"said": "put the left-hand green bean on the plate",
+"text": "put the left-hand green bean on the plate"
+},
+{
+"said": "put the left-hand red bean on the plate",
+"text": "put the left-hand red bean on the plate"
+},
+{
+"said": "put the left-hand white bean on the plate",
+"text": "put the left-hand white bean on the plate"
+},
+{
+"said": "put the red bean in front on the plate",
+"text": "put the red bean in front on the plate"
+},
+{
+"said": "put the red bean in the rear on the plate",
+"text": "put the red bean in the rear on the plate"
+},
+{
+"said": "put the red bean that is farthest from the plate on it",
+"text": "put the red bean that is farthest from the plate on it"
+},
+{
+"said": "put the red bean that is nearest to the plate on it",
+"text": "put the red bean that is nearest to the plate on it"
+},
+{
+"said": "put the right-hand green bean on the plate",
+"text": "put the right-hand green bean on the plate"
+},
+{
+"said": "put the right-hand red bean on the plate",
+"text": "put the right-hand red bean on the plate"
+},
+{
+"said": "put the right-hand white bean on the plate",
+"text": "put the right-hand white bean on the plate"
+},
+{
+"said": "put the white bean in front on the plate",
+"text": "put the white bean in front on the plate"
+},
+{
+"said": "put the white bean in the rear on the plate",
+"text": "put the white bean in the rear on the plate"
+},
+{
+"said": "put the white bean that is farthest from the plate on it",
+"text": "put the white bean that is farthest from the plate on it"
+},
+{
+"said": "put the white bean that is nearest to the plate on it",
+"text": "put the white bean that is nearest to the plate on it"
+},
+{
+"said": "red bean, please",
+"text": "red bean, please"
+},
+{
+"said": "select a bean of a unique color",
+"text": "select a bean of a unique color"
+},
+{
+"said": "select a green bean",
+"text": "select a green bean"
+},
+{
+"said": "select a red bean",
+"text": "select a red bean"
+},
+{
+"said": "select a white bean",
+"text": "select a white bean"
+},
+{
+"said": "select any bean except a green one",
+"text": "select any bean except a green one"
+},
+{
+"said": "select any bean except a red one",
+"text": "select any bean except a red one"
+},
+{
+"said": "select any bean except a white one",
+"text": "select any bean except a white one"
+},
+{
+"said": "select the green bean farthest to the left",
+"text": "select the green bean farthest to the left"
+},
+{
+"said": "select the green bean farthest to the right",
+"text": "select the green bean farthest to the right"
+},
+{
+"said": "select the green bean furthest from the plate",
+"text": "select the green bean furthest from the plate"
+},
+{
+"said": "select the green bean nearest the back",
+"text": "select the green bean nearest the back"
+},
+{
+"said": "select the green bean nearest the front",
+"text": "select the green bean nearest the front"
+},
+{
+"said": "select the green bean nearest to the plate",
+"text": "select the green bean nearest to the plate"
+},
+{
+"said": "select the only one of its color",
+"text": "select the only one of its color"
+},
+{
+"said": "select the red bean farthest to the left",
+"text": "select the red bean farthest to the left"
+},
+{
+"said": "select the red bean farthest to the right",
+"text": "select the red bean farthest to the right"
+},
+{
+"said": "select the red bean furthest from the plate",
+"text": "select the red bean furthest from the plate"
+},
+{
+"said": "select the red bean nearest the back",
+"text": "select the red bean nearest the back"
+},
+{
+"said": "select the red bean nearest the front",
+"text": "select the red bean nearest the front"
+},
+{
+"said": "select the red bean nearest to the plate",
+"text": "select the red bean nearest to the plate"
+},
+{
+"said": "select the white bean farthest to the left",
+"text": "select the white bean farthest to the left"
+},
+{
+"said": "select the white bean farthest to the right",
+"text": "select the white bean farthest to the right"
+},
+{
+"said": "select the white bean furthest from the plate",
+"text": "select the white bean furthest from the plate"
+},
+{
+"said": "select the white bean nearest the back",
+"text": "select the white bean nearest the back"
+},
+{
+"said": "select the white bean nearest the front",
+"text": "select the white bean nearest the front"
+},
+{
+"said": "select the white bean nearest to the plate",
+"text": "select the white bean nearest to the plate"
+},
+{
+"said": "serve a bean, but keep away from igloo-colored",
+"text": "serve a bean, but keep away from white"
+},
+{
+"said": "serve a bean, but keep away from ladybug-colored",
+"text": "serve a bean, but keep away from green"
+},
+{
+"said": "serve a bean, but keep away from pickle-colored",
+"text": "serve a bean, but keep away from green"
+},
+{
+"said": "serve the bean of which there is one color copy only",
+"text": "serve the bean of which there is one color copy only"
+},
+{
+"said": "serve the igloo-colored bean",
+"text": "serve the white bean"
+},
+{
+"said": "serve the igloo-colored bean from the back end",
+"text": "serve the white bean from the back end"
+},
+{
+"said": "serve the igloo-colored bean from the front end",
+"text": "serve the white bean from the front end"
+},
+{
+"said": "serve the igloo-colored bean from the left end",
+"text": "serve the white bean from the left end"
+},
+{
+"said": "serve the igloo-colored bean from the right end",
+"text": "serve the white bean from the right end"
+},
+{
+"said": "serve the igloo-colored bean that is closest by the plate",
+"text": "serve the white bean that is closest by the plate"
+},
+{
+"said": "serve the igloo-colored bean that is farthest out from the plate",
+"text": "serve the white bean that is farthest out from the plate"
+},
+{
+"said": "serve the ladybug-colored bean",
+"text": "serve the green bean"
+},
+{
+"said": "serve the ladybug-colored bean from the back end",
+"text": "serve the green bean from the back end"
+},
+{
+"said": "serve the ladybug-colored bean from the front end",
+"text": "serve the green bean from the front end"
+},
+{
+"said": "serve the ladybug-colored bean from the left end",
+"text": "serve the green bean from the left end"
+},
+{
+"said": "serve the ladybug-colored bean from the right end",
+"text": "serve the green bean from the right end"
+},
+{
+"said": "serve the ladybug-colored bean that is closest by the plate",
+"text": "serve the green bean that is closest by the plate"
+},
+{
+"said": "serve the ladybug-colored bean that is farthest out from the plate",
+"text": "serve the green bean that is farthest out from the plate"
+},
+{
+"said": "serve the pickle-colored bean",
+"text": "serve the green bean"
+},
+{
+"said": "serve the pickle-colored bean from the back end",
+"text": "serve the green bean from the back end"
+},
+{
+"said": "serve the pickle-colored bean from the front end",
+"text": "serve the green bean from the front end"
+},
+{
+"said": "serve the pickle-colored bean from the left end",
+"text": "serve the green bean from the left end"
+},
+{
+"said": "serve the pickle-colored bean from the right end",
+"text": "serve the green bean from the right end"
+},
+{
+"said": "serve the pickle-colored bean that is closest by the plate",
+"text": "serve the green bean that is closest by the plate"
+},
+{
+"said": "serve the pickle-colored bean that is farthest out from the plate",
+"text": "serve the green bean that is farthest out from the plate"
+},
+{
+"said": "take a bean with no other beans of its color",
+"text": "take a bean with no other beans of its color"
+},
+{
+"said": "take a green one",
+"text": "take a green one"
+},
+{
+"said": "take a red one",
+"text": "take a red one"
+},
+{
+"said": "take a white one",
+"text": "take a white one"
+},
+{
+"said": "take any green bean",
+"text": "take any green bean"
+},
+{
+"said": "take any non-green bean",
+"text": "take any non-green bean"
+},
+{
+"said": "take any non-red bean",
+"text": "take any non-red bean"
+},
+{
+"said": "take any non-white bean",
+"text": "take any non-white bean"
+},
+{
+"said": "take any red bean",
+"text": "take any red bean"
+},
+{
+"said": "take any white bean",
+"text": "take any white bean"
+},
+{
+"said": "take the closest green one to the dish",
+"text": "take the closest green one to the dish"
+},
+{
+"said": "take the closest red one to the dish",
+"text": "take the closest red one to the dish"
+},
+{
+"said": "take the closest white one to the dish",
+"text": "take the closest white one to the dish"
+},
+{
+"said": "take the green bean on the far left",
+"text": "take the green bean on the far left"
+},
+{
+"said": "take the green bean on the far right",
+"text": "take the green bean on the far right"
+},
+{
+"said": "take the green one furthest back",
+"text": "take the green one furthest back"
+},
+{
+"said": "take the green one furthest forward",
+"text": "take the green one furthest forward"
+},
+{
+"said": "take the most distant green one from the dish",
+"text": "take the most distant green one from the dish"
+},
+{
+"said": "take the most distant red one from the dish",
+"text": "take the most distant red one from the dish"
+},
+{
+"said": "take the most distant white one from the dish",
+"text": "take the most distant white one from the dish"
+},
+{
+"said": "take the only bean of its color",
+"text": "take the only bean of its color"
+},
+{
+"said": "take the red bean on the far left",
+"text": "take the red bean on the far left"
+},
+{
+"said": "take the red bean on the far right",
+"text": "take the red bean on the far right"
+},
+{
+"said": "take the red one furthest back",
+"text": "take the red one furthest back"
+},
+{
+"said": "take the red one furthest forward",
+"text": "take the red one furthest forward"
+},
+{
+"said": "take the white bean on the far left",
+"text": "take the white bean on the far left"
+},
+{
+"said": "take the white bean on the far right",
+"text": "take the white bean on the far right"
+},
+{
+"said": "take the white one furthest back",
+"text": "take the white one furthest back"
+},
+{
+"said": "take the white one furthest forward",
+"text": "take the white one furthest forward"
+},
+{
+"said": "the bean to pick is green",
+"text": "the bean to pick is green"
+},
+{
+"said": "the bean to pick is green and closest to the plate",
+"text": "the bean to pick is green and closest to the plate"
+},
+{
+"said": "the bean to pick is green and farthest from the plate",
+"text": "the bean to pick is green and farthest from the plate"
+},
+{
+"said": "the bean to pick is green and frontmost",
+"text": "the bean to pick is green and frontmost"
+},
+{
+"said": "the bean to pick is green and leftmost",
+"text": "the bean to pick is green and leftmost"
+},
+{
+"said": "the bean to pick is green and rearmost",
+"text": "the bean to pick is green and rearmost"
+},
+{
+"said": "the bean to pick is green and rightmost",
+"text": "the bean to pick is green and rightmost"
+},
+{
+"said": "the bean to pick is red",
+"text": "the bean to pick is red"
+},
+{
+"said": "the bean to pick is red and closest to the plate",
+"text": "the bean to pick is red and closest to the plate"
+},
+{
+"said": "the bean to pick is red and farthest from the plate",
+"text": "the bean to pick is red and farthest from the plate"
+},
+{
+"said": "the bean to pick is red and frontmost",
+"text": "the bean to pick is red and frontmost"
+},
+{
+"said": "the bean to pick is red and leftmost",
+"text": "the bean to pick is red and leftmost"
+},
+{
+"said": "the bean to pick is red and rearmost",
+"text": "the bean to pick is red and rearmost"
+},
+{
+"said": "the bean to pick is red and rightmost",
+"text": "the bean to pick is red and rightmost"
+},
+{
+"said": "the bean to pick is the only one with its color",
+"text": "the bean to pick is the only one with its color"
+},
+{
+"said": "the bean to pick is white",
+"text": "the bean to pick is white"
+},
+{
+"said": "the bean to pick is white and closest to the plate",
+"text": "the bean to pick is white and closest to the plate"
+},
+{
+"said": "the bean to pick is white and farthest from the plate",
+"text": "the bean to pick is white and farthest from the plate"
+},
+{
+"said": "the bean to pick is white and frontmost",
+"text": "the bean to pick is white and frontmost"
+},
+{
+"said": "the bean to pick is white and leftmost",
+"text": "the bean to pick is white and leftmost"
+},
+{
+"said": "the bean to pick is white and rearmost",
+"text": "the bean to pick is white and rearmost"
+},
+{
+"said": "the bean to pick is white and rightmost",
+"text": "the bean to pick is white and rightmost"
+},
+{
+"said": "the bean to pick must not be green",
+"text": "the bean to pick must not be green"
+},
+{
+"said": "the bean to pick must not be red",
+"text": "the bean to pick must not be red"
+},
+{
+"said": "the bean to pick must not be white",
+"text": "the bean to pick must not be white"
+},
+{
+"said": "the farthest green bean from the plate is fine",
+"text": "the farthest green bean from the plate is fine"
+},
+{
+"said": "the farthest red bean from the plate is fine",
+"text": "the farthest red bean from the plate is fine"
+},
+{
+"said": "the farthest white bean from the plate is fine",
+"text": "the farthest white bean from the plate is fine"
+},
+{
+"said": "the frontmost green bean, please",
+"text": "the frontmost green bean, please"
+},
+{
+"said": "the frontmost red bean, please",
+"text": "the frontmost red bean, please"
+},
+{
+"said": "the frontmost white bean, please",
+"text": "the frontmost white bean, please"
+},
+{
+"said": "the green bean closest to the plate, please",
+"text": "the green bean closest to the plate, please"
+},
+{
+"said": "the green bean farthest from the plate, please",
+"text": "the green bean farthest from the plate, please"
+},
+{
+"said": "the green bean on the very back is fine",
+"text": "the green bean on the very back is fine"
+},
+{
+"said": "the green bean on the very front is fine",
+"text": "the green bean on the very front is fine"
+},
+{
+"said": "the green bean on the very left is fine",
+"text": "the green bean on the very left is fine"
+},
+{
+"said": "the green bean on the very right is fine",
+"text": "the green bean on the very right is fine"
+},
+{
+"said": "the leftmost green bean, please",
+"text": "the leftmost green bean, please"
+},
+{
+"said": "the leftmost red bean, please",
+"text": "the leftmost red bean, please"
+},
+{
+"said": "the leftmost white bean, please",
+"text": "the leftmost white bean, please"
+},
+{
+"said": "the nearest green bean to the plate is fine",
+"text": "the nearest green bean to the plate is fine"
+},
+{
+"said": "the nearest red bean to the plate is fine",
+"text": "the nearest red bean to the plate is fine"
+},
+{
+"said": "the nearest white bean to the plate is fine",
+"text": "the nearest white bean to the plate is fine"
+},
+{
+"said": "the rearmost green bean, please",
+"text": "the rearmost green bean, please"
+},
+{
+"said": "the rearmost red bean, please",
+"text": "the rearmost red bean, please"
+},
+{
+"said": "the rearmost white bean, please",
+"text": "the rearmost white bean, please"
+},
+{
+"said": "the red bean closest to the plate, please",
+"text": "the red bean closest to the plate, please"
+},
+{
+"said": "the red bean farthest from the plate, please",
+"text": "the red bean farthest from the plate, please"
+},
+{
+"said": "the red bean on the very back is fine",
+"text": "the red bean on the very back is fine"
+},
+{
+"said": "the red bean on the very front is fine",
+"text": "the red bean on the very front is fine"
+},
+{
+"said": "the red bean on the very left is fine",
+"text": "the red bean on the very left is fine"
+},
+{
+"said": "the red bean on the very right is fine",
+"text": "the red bean on the very right is fine"
+},
+{
+"said": "the rightmost green bean, please",
+"text": "the rightmost green bean, please"
+},
+{
+"said": "the rightmost red bean, please",
+"text": "the rightmost red bean, please"
+},
+{
+"said": "the rightmost white bean, please",
+"text": "the rightmost white bean, please"
+},
+{
+"said": "the single bean of its color is fine",
+"text": "the single bean of its color is fine"
+},
+{
+"said": "the uniquely colored bean, please",
+"text": "the uniquely colored bean, please"
+},
+{
+"said": "the white bean closest to the plate, please",
+"text": "the white bean closest to the plate, please"
+},
+{
+"said": "the white bean farthest from the plate, please",
+"text": "the white bean farthest from the plate, please"
+},
+{
+"said": "the white bean on the very back is fine",
+"text": "the white bean on the very back is fine"
+},
+{
+"said": "the white bean on the very front is fine",
+"text": "the white bean on the very front is fine"
+},
+{
+"said": "the white bean on the very left is fine",
+"text": "the white bean on the very left is fine"
+},
+{
+"said": "the white bean on the very right is fine",
+"text": "the white bean on the very right is fine"
+},
+{
+"said": "use the chopsticks on a bean that is any color but green",
+"text": "use the chopsticks on a bean that is any color but green"
+},
+{
+"said": "use the chopsticks on a bean that is any color but red",
+"text": "use the chopsticks on a bean that is any color but red"
+},
+{
+"said": "use the chopsticks on a bean that is any color but white",
+"text": "use the chopsticks on a bean that is any color but white"
+},
+{
+"said": "use the chopsticks on a green bean",
+"text": "use the chopsticks on a green bean"
+},
+{
+"said": "use the chopsticks on a red bean",
+"text": "use the chopsticks on a red bean"
+},
+{
+"said": "use the chopsticks on a white bean",
+"text": "use the chopsticks on a white bean"
+},
+{
+"said": "use the chopsticks on the bean with an unshared color",
+"text": "use the chopsticks on the bean with an unshared color"
+},
+{
+"said": "use the chopsticks on the green bean on the back side",
+"text": "use the chopsticks on the green bean on the back side"
+},
+{
+"said": "use the chopsticks on the green bean on the front side",
+"text": "use the chopsticks on the green bean on the front side"
+},
+{
+"said": "use the chopsticks on the green bean on the left side",
+"text": "use the chopsticks on the green bean on the left side"
+},
+{
+"said": "use the chopsticks on the green bean on the right side",
+"text": "use the chopsticks on the green bean on the right side"
+},
+{
+"said": "use the chopsticks on the green bean the longest way from the dish",
+"text": "use the chopsticks on the green bean the longest way from the dish"
+},
+{
+"said": "use the chopsticks on the green bean the shortest way from the dish",
+"text": "use the chopsticks on the green bean the shortest way from the dish"
+},
+{
+"said": "use the chopsticks on the red bean on the back side",
+"text": "use the chopsticks on the red bean on the back side"
+},
+{
+"said": "use the chopsticks on the red bean on the front side",
+"text": "use the chopsticks on the red bean on the front side"
+},
+{
+"said": "use the chopsticks on the red bean on the left side",
+"text": "use the chopsticks on the red bean on the left side"
+},
+{
+"said": "use the chopsticks on the red bean on the right side",
+"text": "use the chopsticks on the red bean on the right side"
+},
+{
+"said": "use the chopsticks on the red bean the longest way from the dish",
+"text": "use the chopsticks on the red bean the longest way from the dish"
+},
+{
+"said": "use the chopsticks on the red bean the shortest way from the dish",
+"text": "use the chopsticks on the red bean the shortest way from the dish"
+},
+{
+"said": "use the chopsticks on the white bean on the back side",
+"text": "use the chopsticks on the white bean on the back side"
+},
+{
+"said": "use the chopsticks on the white bean on the front side",
+"text": "use the chopsticks on the white bean on the front side"
+},
+{
+"said": "use the chopsticks on the white bean on the left side",
+"text": "use the chopsticks on the white bean on the left side"
+},
+{
+"said": "use the chopsticks on the white bean on the right side",
+"text": "use the chopsticks on the white bean on the right side"
+},
+{
+"said": "use the chopsticks on the white bean the longest way from the dish",
+"text": "use the chopsticks on the white bean the longest way from the dish"
+},
+{
+"said": "use the chopsticks on the white bean the shortest way from the dish",
+"text": "use the chopsticks on the white bean the shortest way from the dish"
+},
+{
+"said": "we need a bean of another color than green",
+"text": "we need a bean of another color than green"
+},
+{
+"said": "we need a bean of another color than red",
+"text": "we need a bean of another color than red"
+},
+{
+"said": "we need a bean of another color than white",
+"text": "we need a bean of another color than white"
+},
+{
+"said": "we need the green bean",
+"text": "we need the green bean"
+},
+{
+"said": "we need the green bean at the back end",
+"text": "we need the green bean at the back end"
+},
+{
+"said": "we need the green bean at the front end",
+"text": "we need the green bean at the front end"
+},
+{
+"said": "we need the green bean at the left end",
+"text": "we need the green bean at the left end"
+},
+{
+"said": "we need the green bean at the right end",
+"text": "we need the green bean at the right end"
+},
+{
+"said": "we need the green bean beside the plate",
+"text": "we need the green bean beside the plate"
+},
+{
+"said": "we need the green bean farthest off from the plate",
+"text": "we need the green bean farthest off from the plate"
+},
+{
+"said": "we need the odd one out in color",
+"text": "we need the odd one out in color"
+},
+{
+"said": "we need the red bean",
+"text": "we need the red bean"
+},
+{
+"said": "we need the red bean at the back end",
+"text": "we need the red bean at the back end"
+},
+{
+"said": "we need the red bean at the front end",
+"text": "we need the red bean at the front end"
+},
+{
+"said": "we need the red bean at the left end",
+"text": "we need the red bean at the left end"
+},
+{
+"said": "we need the red bean at the right end",
+"text": "we need the red bean at the right end"
+},
+{
+"said": "we need the red bean beside the plate",
+"text": "we need the red bean beside the plate"
+},
+{
+"said": "we need the red bean farthest off from the plate",
+"text": "we need the red bean farthest off from the plate"
+},
+{
+"said": "we need the white bean",
+"text": "we need the white bean"
+},
+{
+"said": "we need the white bean at the back end",
+"text": "we need the white bean at the back end"
+},
+{
+"said": "we need the white bean at the front end",
+"text": "we need the white bean at the front end"
+},
+{
+"said": "we need the white bean at the left end",
+"text": "we need the white bean at the left end"
+},
+{
+"said": "we need the white bean at the right end",
+"text": "we need the white bean at the right end"
+},
+{
+"said": "we need the white bean beside the plate",
+"text": "we need the white bean beside the plate"
+},
+{
+"said": "we need the white bean farthest off from the plate",
+"text": "we need the white bean farthest off from the plate"
+},
+{
+"said": "white bean, please",
+"text": "white bean, please"
+}
+]

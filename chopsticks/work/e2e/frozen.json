@@ -1,0 +1,514 @@
+{
+ "tasks": [
+  {
+   "i": 0,
+   "seed": 62150000,
+   "color": 0,
+   "task": "pick up the red bean and put it on the plate"
+  },
+  {
+   "i": 1,
+   "seed": 62150000,
+   "color": 1,
+   "task": "pick up the green bean and put it on the plate"
+  },
+  {
+   "i": 2,
+   "seed": 62150000,
+   "color": 2,
+   "task": "pick up the white bean and put it on the plate"
+  },
+  {
+   "i": 3,
+   "seed": 62150001,
+   "color": 0,
+   "task": "pick up the red bean and put it on the plate"
+  },
+  {
+   "i": 4,
+   "seed": 62150001,
+   "color": 1,
+   "task": "pick up the green bean and put it on the plate"
+  },
+  {
+   "i": 5,
+   "seed": 62150001,
+   "color": 2,
+   "task": "pick up the white bean and put it on the plate"
+  },
+  {
+   "i": 6,
+   "seed": 62150002,
+   "color": 0,
+   "task": "pick up the red bean and put it on the plate"
+  },
+  {
+   "i": 7,
+   "seed": 62150002,
+   "color": 1,
+   "task": "pick up the green bean and put it on the plate"
+  },
+  {
+   "i": 8,
+   "seed": 62150002,
+   "color": 2,
+   "task": "pick up the white bean and put it on the plate"
+  },
+  {
+   "i": 9,
+   "seed": 62150003,
+   "color": 0,
+   "task": "pick up the red bean and put it on the plate"
+  },
+  {
+   "i": 10,
+   "seed": 62150003,
+   "color": 1,
+   "task": "pick up the green bean and put it on the plate"
+  },
+  {
+   "i": 11,
+   "seed": 62150003,
+   "color": 2,
+   "task": "pick up the white bean and put it on the plate"
+  },
+  {
+   "i": 12,
+   "seed": 62150004,
+   "color": 0,
+   "task": "pick up the red bean and put it on the plate"
+  },
+  {
+   "i": 13,
+   "seed": 62150004,
+   "color": 1,
+   "task": "pick up the green bean and put it on the plate"
+  },
+  {
+   "i": 14,
+   "seed": 62150004,
+   "color": 2,
+   "task": "pick up the white bean and put it on the plate"
+  },
+  {
+   "i": 15,
+   "seed": 62150005,
+   "color": 0,
+   "task": "pick up the red bean and put it on the plate"
+  },
+  {
+   "i": 16,
+   "seed": 62150005,
+   "color": 1,
+   "task": "pick up the green bean and put it on the plate"
+  },
+  {
+   "i": 17,
+   "seed": 62150005,
+   "color": 2,
+   "task": "pick up the white bean and put it on the plate"
+  },
+  {
+   "i": 18,
+   "seed": 62150006,
+   "color": 0,
+   "task": "pick up the red bean and put it on the plate"
+  },
+  {
+   "i": 19,
+   "seed": 62150006,
+   "color": 1,
+   "task": "pick up the green bean and put it on the plate"
+  },
+  {
+   "i": 20,
+   "seed": 62150006,
+   "color": 2,
+   "task": "pick up the white bean and put it on the plate"
+  },
+  {
+   "i": 21,
+   "seed": 62150007,
+   "color": 0,
+   "task": "pick up the red bean and put it on the plate"
+  },
+  {
+   "i": 22,
+   "seed": 62150007,
+   "color": 1,
+   "task": "pick up the green bean and put it on the plate"
+  },
+  {
+   "i": 23,
+   "seed": 62150007,
+   "color": 2,
+   "task": "pick up the white bean and put it on the plate"
+  },
+  {
+   "i": 24,
+   "seed": 62150008,
+   "color": 0,
+   "task": "pick up the red bean and put it on the plate"
+  },
+  {
+   "i": 25,
+   "seed": 62150008,
+   "color": 1,
+   "task": "pick up the green bean and put it on the plate"
+  },
+  {
+   "i": 26,
+   "seed": 62150008,
+   "color": 2,
+   "task": "pick up the white bean and put it on the plate"
+  },
+  {
+   "i": 27,
+   "seed": 62150009,
+   "color": 0,
+   "task": "pick up the red bean and put it on the plate"
+  },
+  {
+   "i": 28,
+   "seed": 62150009,
+   "color": 1,
+   "task": "pick up the green bean and put it on the plate"
+  },
+  {
+   "i": 29,
+   "seed": 62150009,
+   "color": 2,
+   "task": "pick up the white bean and put it on the plate"
+  }
+ ],
+ "modes": [
+  "point",
+  "wrong",
+  "centroid",
+  "run3"
+ ],
+ "approach_end_step": 70,
+ "control_end_step": 180,
+ "end_step": 700,
+ "replan_steps": 50,
+ "blend_steps": 5,
+ "control_color": "full-match original instruction text; red/green/white token",
+ "wrong_color": "red->green->white->red; both approach language and probe point change",
+ "centroid": "arithmetic mean of all RGB-detected bean world xy; no truth",
+ "controller_anchor": "actual robot tip midpoint xy at exactly step 70",
+ "carry_time_mapping": "carry fixed handover 3.0 s translated by capture additional 0.60 s to 3.60 s; 1 s replanning; same frozen smooth hold blend",
+ "pose_bridge": true,
+ "pose_bridge_seconds": 0.48,
+ "pose_bridge_settle_seconds": 0.12,
+ "dev_tasks": [
+  {
+   "i": 3,
+   "seed": 62160001,
+   "color": 0,
+   "task": "pick up the red bean and put it on the plate"
+  },
+  {
+   "i": 4,
+   "seed": 62160001,
+   "color": 1,
+   "task": "pick up the green bean and put it on the plate"
+  },
+  {
+   "i": 5,
+   "seed": 62160001,
+   "color": 2,
+   "task": "pick up the white bean and put it on the plate"
+  }
+ ],
+ "carry_frozen": {
+  "code_sha": "4254de4d7db621595aff33d805e8b18116333f54bc8eff1df24e7d09a3fdf0ae",
+  "checkpoint_sha": "2991b61b4576b1d6b22578d9df01034fd504d7d8c22b4f8a41969dc45d8bc506",
+  "blend_s": 0.1,
+  "replan_s": 1.0,
+  "dev_seeds": [
+   62140000,
+   62140001
+  ],
+  "dev_seams": [
+   {
+    "first_substep_dt_s": 0.000500000000000167,
+    "first_1ms_ctrl_arm_max_rad": 0.0010714271390273034,
+    "first_substep_ctrl_arm_max_rad": 0.007331714765166142,
+    "first_substep_ctrl_hand_max_rad": 2.384185791015625e-07,
+    "first_substep_nominal_arm_max_rad": 5.298730944236496e-06,
+    "first_20ms_hand_max_rad": 7.033348083496094e-06,
+    "first_20ms_arm_max_rad": 0.0002120440058281936,
+    "first_20ms_xyz_mm": 0.053111765533685684,
+    "first_20ms_rot_deg": 0.0068797701969742775,
+    "raw_100ms_hand_max_rad": 0.0011657476425170898,
+    "near_seam_ctrl_arm_max_rad": 0.15913564755213971,
+    "near_seam_ctrl_hand_max_rad": 1.1801719665527344e-05,
+    "near_seam_nominal_arm_max_rad": 0.00022950864290427475
+   },
+   {
+    "first_substep_dt_s": 0.000500000000000167,
+    "first_1ms_ctrl_arm_max_rad": 0.0010714271390273034,
+    "first_substep_ctrl_arm_max_rad": 0.007331714765166142,
+    "first_substep_ctrl_hand_max_rad": 2.384185791015625e-07,
+    "first_substep_nominal_arm_max_rad": 5.298730944236496e-06,
+    "first_20ms_hand_max_rad": 7.033348083496094e-06,
+    "first_20ms_arm_max_rad": 0.0002120440058281936,
+    "first_20ms_xyz_mm": 0.053111765533685684,
+    "first_20ms_rot_deg": 0.0068797701969742775,
+    "raw_100ms_hand_max_rad": 0.0011657476425170898,
+    "near_seam_ctrl_arm_max_rad": 0.15913564755213971,
+    "near_seam_ctrl_hand_max_rad": 1.1801719665527344e-05,
+    "near_seam_nominal_arm_max_rad": 0.00022950864290427475
+   },
+   {
+    "first_substep_dt_s": 0.000500000000000167,
+    "first_1ms_ctrl_arm_max_rad": 0.0010122637595284534,
+    "first_substep_ctrl_arm_max_rad": 0.007042376100261816,
+    "first_substep_ctrl_hand_max_rad": 1.1920928955078125e-07,
+    "first_substep_nominal_arm_max_rad": 5.004474116887536e-06,
+    "first_20ms_hand_max_rad": 3.5762786865234375e-06,
+    "first_20ms_arm_max_rad": 0.00020028966420060357,
+    "first_20ms_xyz_mm": 0.05042758956551552,
+    "first_20ms_rot_deg": 0.005877128802239895,
+    "raw_100ms_hand_max_rad": 0.0005891323089599609,
+    "near_seam_ctrl_arm_max_rad": 0.14908067698114513,
+    "near_seam_ctrl_hand_max_rad": 5.9604644775390625e-06,
+    "near_seam_nominal_arm_max_rad": 0.00020381024122673175
+   }
+  ],
+  "hashes": {
+   "sim/carry/freeze.py": "12a4fc7beabc191c220318927fb9a28764f9ae7e9c010fdcf8ca60c11d9dcf52",
+   "sim/carry/evaluate.py": "4254de4d7db621595aff33d805e8b18116333f54bc8eff1df24e7d09a3fdf0ae",
+   "sim/carry/movie.py": "cafc75f9c7f993a70026ccdc66fcb041a02bf5ad43a59e4ca5e360d8596e1449",
+   "sim/carry/runtime.py": "0a66d706c850867c3fd0b19250840cdc47fcf144bbd5d718f3a74ecc7ac4c3a9",
+   "sim/carry/report.py": "8c8a897c05628cec72284dbc25dffe9e6d71ae45a14f0f5d164440d4097446cf",
+   "sim/carry/audit.py": "86697d92d535ff3ccf8376defb0afda552ade541f84fadb7d5b51e9f82184f90",
+   "sim/carry/pipeline.sh": "1ca2b0b45b92af2320a7e4aefb382e24c4c4d3f3239c2995d912e8c7c8b674d6",
+   "sim/carry/run.sh": "b0d70e52bd9d2f38226d8167432ae13544aded77565c42fbdff6e3d28ed8f8be",
+   "sim/carry/cpu.sh": "b823833a957472f3b057916b773971e2e5ccdaa490fa828c48c3ef1af7a427e9",
+   "sim/carry/render.sh": "14ce42bcf2322a6c82657aa9fd6a872a161741c9ac532554d441f59008b42959",
+   "sim/carry/thread_limit.c": "507bbc181933426e6e3f7ee0f223816e635a081c0f9885e54102fc01678b41ac",
+   "work/carry/protocol.md": "194c2333fd9a9136f759c75aec6a19edd25097661e63a30ef3090cd13475f27a",
+   "sim/grasp2/servo.py": "1975a774bb9f56ad06cd3d44ecef81be467ceb71b20e17a2818bed6502439908",
+   "sim/grasp2/evaluate.py": "10455091b5ba418ac8788e1946b228e9f3286c7b2f5575352ad5a057760a7b6e",
+   "sim/grasp2/check_results.py": "06f00b2769b2bee13f8df02ba2222f9ade915e9dba08b3eceb9d37369865e400",
+   "sim/grasp2/trials2.py": "5df9388a58d04344e84d7a3bab9748f25be21548098c3b4096a4f9a5212e5e08",
+   "sim/grasp2/relative.py": "b509f1919d76630201be0a84eed2124ae6b3da391370ce86c27a979dc89b9f8d",
+   "sim/grasp2/movie2.py": "bf0f550ca69427c4e3f9b38aa6f202ea2fae18cf804b335605233fa77f41954e",
+   "sim/hier/control.py": "4cdbdfce2eef567b2dbc3b272c9e3315c7fce8984d24f9ab2359d29904d88a17",
+   "sim/run5/common.py": "9e6938097442d8995adab3255a452597e5de1c640176f625cdee819e83e6fee2",
+   "sim/demo4/color_env.py": "15ea8592981065b45296168f118d0fc0372a96866dddbba4e32a92d4a08e03d8",
+   "work/smolvla/run3prep/policy4.py": "1f8e039646a6ef482b2677fa2e333bef086fde980c272ed99784e5e2cd157c55",
+   "work/smolvla/run3prep/eval5.py": "9e89d9186fd97ef23ab97eb9138c35b9f82cb1c961e582183d9c80131c9b9fc4",
+   "work/smolvla/run3prep/action4.py": "9597376211705b0e66f8e8967f753164b1b97d8c08c5bc20b7f3f684889b9f1b",
+   "work/demo2/replay/join.py": "e882d86d6906842151709a456c7d65066930818d8672e1bb84bb21c95a8a8eac"
+  },
+  "decision": "\u6700\u521d\u306e\u914d\u7f6e\u3067\u8155ctrl\u306e\u5dee\u3092\u8a8d\u3081\u30010.10\u79d2\u306e\u6df7\u5408\u3092\u8ffd\u52a0\u3002\u5225\u306e\u4e88\u50991\u914d\u7f6e3\u6307\u793a\u3067\u5dee\u306e\u7dda\u5185\u3092\u78ba\u8a8d\u3002"
+ },
+ "dev_seeds": [
+  62160000,
+  62160001
+ ],
+ "final_passes": 1,
+ "hashes": {
+  "work/smolvla/run3/best.pt": "2991b61b4576b1d6b22578d9df01034fd504d7d8c22b4f8a41969dc45d8bc506",
+  "work/point/weights-point.pt": "0075d5781c0194262f182158a75b3356b2944fe42a8b5facdd2bdffcf03738b1",
+  "work/probe/run3.pt": "f25f771a24de1a217298bc0a0dbf3267fc3fa3b8ec8e9e4d2e0a624dd568416b"
+ },
+ "fixed_at": "2026-12-25T01:29:35.886086+09:00",
+ "dev_results": [
+  {
+   "i": 3,
+   "seed": 62160001,
+   "mode": "centroid",
+   "success": true,
+   "outcome": "success",
+   "steps": 700
+  },
+  {
+   "i": 3,
+   "seed": 62160001,
+   "mode": "point",
+   "success": true,
+   "outcome": "success",
+   "steps": 700
+  },
+  {
+   "i": 3,
+   "seed": 62160001,
+   "mode": "run3",
+   "success": true,
+   "outcome": "success",
+   "steps": 700
+  },
+  {
+   "i": 3,
+   "seed": 62160001,
+   "mode": "wrong",
+   "success": false,
+   "outcome": "no_lift",
+   "steps": 700
+  },
+  {
+   "i": 4,
+   "seed": 62160001,
+   "mode": "centroid",
+   "success": true,
+   "outcome": "success",
+   "steps": 700
+  },
+  {
+   "i": 4,
+   "seed": 62160001,
+   "mode": "point",
+   "success": true,
+   "outcome": "success",
+   "steps": 700
+  },
+  {
+   "i": 4,
+   "seed": 62160001,
+   "mode": "run3",
+   "success": true,
+   "outcome": "success",
+   "steps": 700
+  },
+  {
+   "i": 4,
+   "seed": 62160001,
+   "mode": "wrong",
+   "success": false,
+   "outcome": "post_lift",
+   "steps": 700
+  },
+  {
+   "i": 5,
+   "seed": 62160001,
+   "mode": "centroid",
+   "success": true,
+   "outcome": "success",
+   "steps": 700
+  },
+  {
+   "i": 5,
+   "seed": 62160001,
+   "mode": "point",
+   "success": true,
+   "outcome": "success",
+   "steps": 700
+  },
+  {
+   "i": 5,
+   "seed": 62160001,
+   "mode": "run3",
+   "success": true,
+   "outcome": "success",
+   "steps": 700
+  },
+  {
+   "i": 5,
+   "seed": 62160001,
+   "mode": "wrong",
+   "success": false,
+   "outcome": "post_lift",
+   "steps": 700
+  },
+  {
+   "i": 0,
+   "seed": 62160000,
+   "mode": "centroid",
+   "success": true,
+   "outcome": "success",
+   "steps": 700
+  },
+  {
+   "i": 0,
+   "seed": 62160000,
+   "mode": "point",
+   "success": false,
+   "outcome": "no_lift",
+   "steps": 700
+  },
+  {
+   "i": 0,
+   "seed": 62160000,
+   "mode": "run3",
+   "success": false,
+   "outcome": "no_lift",
+   "steps": 700
+  },
+  {
+   "i": 0,
+   "seed": 62160000,
+   "mode": "wrong",
+   "success": false,
+   "outcome": "no_lift",
+   "steps": 700
+  },
+  {
+   "i": 1,
+   "seed": 62160000,
+   "mode": "centroid",
+   "success": true,
+   "outcome": "success",
+   "steps": 700
+  },
+  {
+   "i": 1,
+   "seed": 62160000,
+   "mode": "point",
+   "success": false,
+   "outcome": "no_lift",
+   "steps": 700
+  },
+  {
+   "i": 1,
+   "seed": 62160000,
+   "mode": "run3",
+   "success": false,
+   "outcome": "no_lift",
+   "steps": 700
+  },
+  {
+   "i": 1,
+   "seed": 62160000,
+   "mode": "wrong",
+   "success": false,
+   "outcome": "no_lift",
+   "steps": 700
+  },
+  {
+   "i": 2,
+   "seed": 62160000,
+   "mode": "centroid",
+   "success": true,
+   "outcome": "success",
+   "steps": 700
+  },
+  {
+   "i": 2,
+   "seed": 62160000,
+   "mode": "point",
+   "success": false,
+   "outcome": "no_lift",
+   "steps": 700
+  },
+  {
+   "i": 2,
+   "seed": 62160000,
+   "mode": "run3",
+   "success": false,
+   "outcome": "no_lift",
+   "steps": 700
+  },
+  {
+   "i": 2,
+   "seed": 62160000,
+   "mode": "wrong",
+   "success": false,
+   "outcome": "no_lift",
+   "steps": 700
+  }
+ ],
+ "selection": "first layout exposed approach-to-controller pose jumps; add 0.48 s pose reconciliation within capture pause, then check one further layout; two layouts total"
+}
